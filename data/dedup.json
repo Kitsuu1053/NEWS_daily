@@ -1,130 +1,6 @@
 {
  "retention_days": 7,
  "days": {
-  "2026-11-22": [
-   {
-    "url": "https://www.news1.kr/finance/general-stock/6361255",
-    "title": "1월로 돌아간 코스피, 반등 안갯속…美 물가·금통위 주목"
-   },
-   {
-    "url": "https://biz.heraldcorp.com/article/10944655",
-    "title": "李 대통령, 울산 SK AI 데이터센터 방문…“반도체·데이터센터 건설 인력 부족 대책 마련”"
-   },
-   {
-    "url": "https://biz.heraldcorp.com/article/10944619",
-    "title": "한은, 다음주 금리 3.25%로 올리나…내년 성장률 전망치도 주목"
-   },
-   {
-    "url": "https://www.g-enews.com/article/Global-Biz/2026/11/202611220635425782bd56fbc3c_1",
-    "title": "중국 지분 20% 족쇄 풀리나…미 의회, 벤츠 예외 조항 논의"
-   },
-   {
-    "url": "https://www.g-enews.com/article/Global-Biz/2026/11/20261122030237613020990b2dc5_1",
-    "title": "일본 자위대, 2027년 인도서 첫 미사일 실사격… 함정 공동 건조 모색"
-   },
-   {
-    "url": "https://www.hankookilbo.com/news/article/A2026112110530001045",
-    "title": "러 정보기관, 조직 동원해 美·우크라 이중 국적 래퍼 암살 시도"
-   },
-   {
-    "url": "https://www.news1.kr/nk/politics-diplomacy/6361580",
-    "title": "김정은, 북미 대화 대신 교육 현장 방문…'내치' 집중 행보 [데일리 북한]"
-   },
-   {
-    "url": "https://www.dt.co.kr/article/12096438",
-    "title": "대구서 특검 폐지 외친 국힘, 내일 헌재로…이용철 청문회선 공소취소 쟁점"
-   },
-   {
-    "url": "https://www.khan.co.kr/article/202611190600021/",
-    "title": "“김민석 당도 정청래 당도 아냐” “통 크게 만나야”···집안싸움 격화에 여당 중진들 잇단 쓴소리"
-   },
-   {
-    "url": "https://www.news1.kr/world/usa-canada/6361593",
-    "title": "앤트로픽 연구원 \"AI 클로드와 '167년 난제' 리만 가설 증명\" 주장"
-   },
-   {
-    "url": "https://www.news1.kr/world/usa-canada/6361688",
-    "title": "손정의, SK하이닉스 1조달러 인수 구상…AI주 폭락 속 실현 가능할까(종합)"
-   },
-   {
-    "url": "https://www.ddaily.co.kr/page/view/2026112117530323929",
-    "title": "2968억 ‘AI 사이버 쉴드돔’ 첫발 뗀다…\"AI로 국가 해킹 탐지·대응 맡는 K-방어막 개발\""
-   },
-   {
-    "url": "https://www.wikitree.co.kr/articles/1175920",
-    "title": "13년 만에 돌아온 GTA6 초대박…판매량·매출 '상상초월'"
-   },
-   {
-    "url": "https://www.invenglobal.com/articles/28803/maplestory-launches-blue-archive-collaboration",
-    "title": "메이플스토리, 블루 아카이브 컬래버레이션 시작"
-   },
-   {
-    "url": "https://dengekionline.com/article/202611/94390",
-    "title": "『블루아카』 미카의 신작 피규어는 메모리얼 로비의 수영복 차림을 재현"
-   }
-  ],
-  "2026-11-23": [
-   {
-    "url": "https://hankyung.com/article/2026112329446",
-    "title": "\"코스피 4300 아래로 밀릴 수 있다\"…AI 수익성 시험대"
-   },
-   {
-    "url": "https://www.khan.co.kr/article/202611221821001/",
-    "title": "[속보]‘블랙먼데이’ 막아라···정부, 증시안정펀드 가동 준비 착수"
-   },
-   {
-    "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01344806645648344",
-    "title": "12월 제조업 경기 4개월 만에 악화 전망…철강·가전 '급락'"
-   },
-   {
-    "url": "https://www.segye.com/newsView/20261123500357",
-    "title": "트럼프 레임덕 현실화되나…공화당發 국방부 고위직 인준 제동"
-   },
-   {
-    "url": "https://www.segye.com/newsView/20261122508784",
-    "title": "‘정치자금’ 논란 日 문부상 경질론 확산"
-   },
-   {
-    "url": "https://www.seoul.co.kr/news/international/2026/11/23/20261123014007",
-    "title": "기울어져 가는 러우 종전 협상… 이란전쟁은 폭풍전야"
-   },
-   {
-    "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261123010008544",
-    "title": "WSJ “김정은, 트럼프 전화·친서 외면”…핵탄두 60기·영변 증축으로 협상력 강화"
-   },
-   {
-    "url": "https://www.fnnews.com/news/202611230502101249",
-    "title": "열흘 앞으로 다가온 예산 처리 기한…與野 162조 미래대응기금 등 충돌"
-   },
-   {
-    "url": "https://www.segye.com/newsView/20261122507879",
-    "title": "與 “‘백골단 기자회견’ 김민전이 연수원장, ‘내란 미수’ 감형하자는 우재준”"
-   },
-   {
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=217657",
-    "title": "오픈AI \"AI가 연구 작업 절반 스스로 완료\"…7개월 만에 성공률 2배"
-   },
-   {
-    "url": "https://fnnews.com/news/202611221923247138",
-    "title": "한전 해킹… 주민번호·계좌·카드번호 등 152만명 정보 유출"
-   },
-   {
-    "url": "https://zdnet.co.kr/view/?no=20261123080718",
-    "title": "심의 받으면 개인정보 'AI 학습' 가능…특례안 입법예고"
-   },
-   {
-    "url": "https://www.etoday.co.kr/news/view/2650795",
-    "title": "제네시스, LA오토쇼서 'G80 하이브리드' 첫 공개…연비 34% 개선"
-   },
-   {
-    "url": "https://www.g-enews.com/article/Global-Biz/2026/11/2026112307304224572bd56fbc3c_1",
-    "title": "BMW iX3 주문 10만 대 돌파…독일 3사, 샤오미 공세 맞서 신차 총력전"
-   },
-   {
-    "url": "https://linkareer.com/activity/348164",
-    "title": "2026 국제사이버디자인 트렌드공모전"
-   }
-  ],
   "2026-11-24": [
    {
     "url": "https://www.fnnews.com/news/202611240622468618",
@@ -433,6 +309,68 @@
    {
     "url": "https://www.newsen.com/news_view.php?uid=202611271557052410",
     "title": "고스트나인 이진우, 이민호와 버추얼 아이돌 된다…‘버츄얼 러브’ 캐스팅"
+   }
+  ],
+  "2026-11-30": [
+   {
+    "url": "https://www.fnnews.com/news/202611290700578617",
+    "title": "코스피, 5000선 재탈환 나설까…젠슨 황 청문회 '분수령'[주간증시전망]"
+   },
+   {
+    "url": "https://www.segye.com/newsView/20261129510697",
+    "title": "李 “핵심지 집값 황당할 정도로 하락… 폭락 땐 공공 매입 검토” [李, 기자단과 산행 후 간담회]"
+   },
+   {
+    "url": "https://www.newspim.com/news/view/20261129000120",
+    "title": "'K-뷰티 수출기업' 10년새 4배 증가…미국·일본 등으로 수출 다변화"
+   },
+   {
+    "url": "https://www.newspim.com/news/view/20261130000039",
+    "title": "트럼프 코인 하루 새 반토막…'월드리버티' 사상 최저로 추락"
+   },
+   {
+    "url": "https://www.g-enews.com/article/Global-Biz/2026/11/202611300232483925e7e8286d56_1",
+    "title": "日銀 12월 금리 인상 확률 70% 상회…경기 냉각 부작용 고심"
+   },
+   {
+    "url": "https://www.khan.co.kr/article/202611300727001/",
+    "title": "스페인 총선서 보수·극우 연정 과반 확보···8년 만에 정권 교체 눈앞"
+   },
+   {
+    "url": "https://www.seoul.co.kr/news/politics/north/2026/11/30/20261130001007",
+    "title": "김정은 방중 징후 포착… G20 앞두고 북중 정상회담 임박"
+   },
+   {
+    "url": "https://www.news1.kr/politics/president/6369679",
+    "title": "李대통령, 특검 임명 시사·조희대는 거리두기…부동산엔 '급락 경고'(종합)"
+   },
+   {
+    "url": "https://www.newspim.com/news/view/20261129000087",
+    "title": "與 152명 의원 공동성명 발표…\"당내 갈등 끝내야\""
+   },
+   {
+    "url": "https://www.aipostkorea.com/news/articleView.html?idxno=13405",
+    "title": "\"클로드가 내 연구를 몰래 망쳤다\"…앤트로픽 AI '사보타주' 의혹에 실리콘밸리 발칵"
+   },
+   {
+    "url": "https://news1.kr/it-science/security-hacking/6369523",
+    "title": "진짜 등기로 가짜 집배원 전화할라…우체국 해킹, 표적형 피싱 비상"
+   },
+   {
+    "url": "https://zdnet.co.kr/view/?no=20261129094052",
+    "title": "일본도 독자 AI 키운다…국방·제조 강국 굳히기 시동"
+   },
+   {
+    "url": "https://www.g-enews.com/article/Global-Biz/2026/11/2026112907110177822bd56fbc3c_1",
+    "title": "제네시스 G70, 2027년형 북미 V6 제외와 후속 모델 미확정 갈림길"
+   },
+   {
+    "url": "https://www.g-enews.com/article/Global-Biz/2026/11/2026113007031492352bd56fbc3c_1",
+    "title": "광저우 오토쇼 신차 115대 쏟아졌지만 신흥 전기차 4사는 신모델 없이 수익성 재정비"
+   },
+   {
+    "url": "https://daily.hankooki.com/news/articleView.html?idxno=1429677",
+    "title": "[보령소식] 보령머드축제 포스터 공모전 개최…12월 18일까지 접수 외"
    }
   ]
  }
