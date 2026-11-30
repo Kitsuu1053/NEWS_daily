@@ -1,68 +1,6 @@
 {
  "retention_days": 7,
  "days": {
-  "2026-11-24": [
-   {
-    "url": "https://www.fnnews.com/news/202611240622468618",
-    "title": "[뉴욕증시] 젠슨 황 복귀에 AI 테마 부활…엔비디아 31.5% 폭등"
-   },
-   {
-    "url": "https://www.fnnews.com/news/202611231826525669",
-    "title": "\"증안펀드 더해 비상계획까지 염두 공매도 금지 대신 3개월 특별 감시\" [증시 장중 4600도 붕괴]"
-   },
-   {
-    "url": "https://biz.sbs.co.kr/article/20000348373",
-    "title": "소비심리 두 달째 위축…집값 전망 8개월 만에 최대폭 하락"
-   },
-   {
-    "url": "https://newspim.com/news/view/20261123000003",
-    "title": "美 민주, 하원 최소 258석 확보…1992년 이후 최대 다수당"
-   },
-   {
-    "url": "https://www.g-enews.com/article/Global-Biz/2026/11/202611232335097972e7e8286d56_1",
-    "title": "일본, 소비세 감세 우선에 방위비 조정 부상…여당 내 국방·재정 이견"
-   },
-   {
-    "url": "https://view.asiae.co.kr/article/2026112310503517665",
-    "title": "화석연료 전환 합의 끝내 무산…COP31, 17년 만의 포괄합의 실패(종합)[과학을읽다]"
-   },
-   {
-    "url": "https://www.seoul.co.kr/news/politics/2026/11/24/20261124001005",
-    "title": "[단독] 李 정부도 ‘북한은 적’… 北 적대적 두 국가론, DMZ 지뢰 폭발 영향"
-   },
-   {
-    "url": "https://www.newspim.com/news/view/20261123001076",
-    "title": "외교·통일·행안·문체 개각…민주 \"국익 인선\" vs 국민의힘 \"코드 돌려막기 인사\""
-   },
-   {
-    "url": "https://www.sedaily.com/article/20117916",
-    "title": "박선원 “신천지 4만3000명 입당” 주장에…최민희, 회의중 퇴장"
-   },
-   {
-    "url": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/",
-    "title": "앤트로픽, AI 에이전트가 코드 변경을 검토·수정·승인하는 '클로드 십' 출시"
-   },
-   {
-    "url": "https://zdnet.co.kr/view/?no=20261123143642",
-    "title": "반도체 호황에 韓장비 코스닥 3인방, 작년 매출 추월…삼성·SK 투자 효과"
-   },
-   {
-    "url": "https://m.inews24.com/v/2029500",
-    "title": "삼성전자, 오늘 임원인사·조직개편…반도체 승진 폭 주목"
-   },
-   {
-    "url": "https://www.newspim.com/news/view/20261123000306",
-    "title": "[EPL] '8분 만에 퇴장' 맨유, 포체티노 감독 데뷔전서 리버풀에 0-4 완패"
-   },
-   {
-    "url": "https://biz.heraldcorp.com/article/10946377",
-    "title": "“디자인혁신, 기술혁신 넘는 가치 제공”"
-   },
-   {
-    "url": "https://www.gukjenews.com/news/articleView.html?idxno=3760308",
-    "title": "'치이카와 클리닉' 팝업 1차 사전예약 하루 연기된 이유"
-   }
-  ],
   "2026-11-25": [
    {
     "url": "https://www.fnnews.com/news/202611250626366579",
@@ -371,6 +309,68 @@
    {
     "url": "https://daily.hankooki.com/news/articleView.html?idxno=1429677",
     "title": "[보령소식] 보령머드축제 포스터 공모전 개최…12월 18일까지 접수 외"
+   }
+  ],
+  "2026-12-01": [
+   {
+    "url": "https://www.newspim.com/news/view/20261130001050",
+    "title": "[마감시황] 돌아온 외국인 '3.2조' 베팅…코스피 5221.17 마감"
+   },
+   {
+    "url": "https://www.newspim.com/news/view/20261130000666",
+    "title": "10.7조 증안펀드 오늘부터 납입 개시...금융위 \"펀드 규모 추가 확대\""
+   },
+   {
+    "url": "https://www.news1.kr/economy/trend/6371070",
+    "title": "실거주 1주택 종부세 공제 14억…세법개정안 재경위 통과"
+   },
+   {
+    "url": "https://www.news1.kr/world/usa-canada/6370486",
+    "title": "트럼프 \"영화·TV 제작, 미국으로 되돌릴 것…입법 매진\""
+   },
+   {
+    "url": "https://www.fnnews.com/news/202611301632564532",
+    "title": "日금리 1.5% 가나..우에다 \"12월 회의도 인상 판단\""
+   },
+   {
+    "url": "https://m.sedaily.com/article/20120935",
+    "title": "트럼프, 이란 추가공습 제동…네타냐후 집권연장 빨간불"
+   },
+   {
+    "url": "https://www.nocutnews.co.kr/news/6614655",
+    "title": "4성 장군 배출로 '준4군 체제' 첫 단추…해병대 남은 과제는?"
+   },
+   {
+    "url": "https://view.asiae.co.kr/article/2026113019142312817",
+    "title": "李대통령, '조작기소 특검'에 이임성 임명…최대 309명·200일 활동"
+   },
+   {
+    "url": "https://biz.heraldcorp.com/article/10953631",
+    "title": "‘예산 법정시한’ D-2…與野, 미래대응기금 진통 지속 [이런정치]"
+   },
+   {
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=217958",
+    "title": "앤트로픽, AI 개발 '14일 대기' 도입...차세대 모델 학습 6주 연기"
+   },
+   {
+    "url": "https://www.fnnews.com/news/202612010631002808",
+    "title": "'청문회' 젠슨 황 운명의 한 주…K반도체, '수출 통제' 강화 여부 촉각"
+   },
+   {
+    "url": "https://www.newstomato.com/ReadNews.aspx?no=1322396",
+    "title": "'모두의 AI' 출시 임박…공공서비스 차별화 관건"
+   },
+   {
+    "url": "https://www.news1.kr/sports/overseas-soccer/6369372",
+    "title": "'포체티노 체제' 맨유, 홈 데뷔전에서 브렌트퍼드에 0-4 완패"
+   },
+   {
+    "url": "https://www.gukjenews.com/news/articleView.html?idxno=3762628",
+    "title": "제11회 대한민국사진축전, 12월 3일 서울 aT센터서 개최...故 문선호 특별 회고전"
+   },
+   {
+    "url": "https://www.fnnews.com/news/202611301432249319",
+    "title": "네이버웹툰, 연말 팝업 연다…굿즈 200여종 판매"
    }
   ]
  }
