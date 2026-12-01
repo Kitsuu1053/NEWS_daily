@@ -1,68 +1,6 @@
 {
  "retention_days": 7,
  "days": {
-  "2026-11-25": [
-   {
-    "url": "https://www.fnnews.com/news/202611250626366579",
-    "title": "[뉴욕증시] 엔비디아 약세 속 기술주 후퇴…앤스로픽, 공모가 붕괴"
-   },
-   {
-    "url": "https://www.fnnews.com/news/202611241104054000",
-    "title": "내년 韓경제, 모두의 성장 구현한다…국민 삶의 질 지표도 개발"
-   },
-   {
-    "url": "https://www.newspim.com/news/view/20261124001269",
-    "title": "11월 기업 체감경기 한 달 만에 하락…수출기업·내수기업 희비"
-   },
-   {
-    "url": "https://www.newsis.com/view/NISX20261124_0003881830",
-    "title": "美 USTR, 빠르면 이번주 中·EU·14개국 ‘과잉생산 관세’ 조사 발표"
-   },
-   {
-    "url": "https://www.news1.kr/world/northeast-asia/6364813",
-    "title": "日총리, 美제재 받는 ICC 공개 지지…\"내년 분담금도 앞당겨 낸다\""
-   },
-   {
-    "url": "https://www.news1.kr/world/europe/6364880",
-    "title": "젤렌스키 \"美, 내년 1월 이전 우크라 종전 합의 위해 협상 서둘러\""
-   },
-   {
-    "url": "https://news1.kr/diplomacy/defense-diplomacy/6363991",
-    "title": "국방부 \"러 군용기 KADIZ 진입 무관 초치 항의 계획\""
-   },
-   {
-    "url": "https://www.news1.kr/politics/assembly/6364665",
-    "title": "장동혁 '조작징계' 의혹 작심 반박…한동훈 \"배후 조종 자인\"(종합)"
-   },
-   {
-    "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003287906&PAGE_CD=N0002&CMPT_CD=M0112",
-    "title": "12월 3일, '국민주권의 날'로 지정됐다"
-   },
-   {
-    "url": "https://www.ddaily.co.kr/page/view/2026112506040732097",
-    "title": "패치 나올 때까지 AI가 방패…오픈AI·시스코, 오픈소스 '시루도' 공개"
-   },
-   {
-    "url": "https://www.etnews.com/20261124000060",
-    "title": "삼성전자 임원 131명 승진…역대 최대 실적에도 30명 줄이고 반도체 집중"
-   },
-   {
-    "url": "https://www.ddaily.co.kr/page/view/2026112418085132281",
-    "title": "정부, AI기본법 제도개선·규제유예 방향 논의…25일 비공개 간담회"
-   },
-   {
-    "url": "https://mantan-web.jp/article/20261124dog00m200104000a.html",
-    "title": "마법사의 밤: 극장판 애니메이션 속편 제작 결정"
-   },
-   {
-    "url": "https://www.starnewskorea.com/movie/2026/11/24/2026112415080699072",
-    "title": "\"때가 왔다\"..막 오른 '어벤져스: 둠스데이', 사상 최대 결전 예고"
-   },
-   {
-    "url": "https://isplus.com/article/view/isp202611240069",
-    "title": "‘신의 구슬’ 안보현·이성민·하윤경, 고려 희망 찾아 목숨건 여정"
-   }
-  ],
   "2026-11-26": [
    {
     "url": "https://www.hankyung.com/article/202611259903i",
@@ -371,6 +309,68 @@
    {
     "url": "https://www.fnnews.com/news/202611301432249319",
     "title": "네이버웹툰, 연말 팝업 연다…굿즈 200여종 판매"
+   }
+  ],
+  "2026-12-02": [
+   {
+    "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/02/20261202500005",
+    "title": "[서울데이터랩]미국 증시, 기술주·반도체 강세에 일제히 상승 마감…나스닥 1.31%↑"
+   },
+   {
+    "url": "https://www.segye.com/newsView/20261201516508",
+    "title": "한·일 통화스와프 체결… 100억弗 규모 3년 연장"
+   },
+   {
+    "url": "https://www.segye.com/newsView/20261201516521",
+    "title": "‘반도체의 힘’… 11월 수출액 1216억弗 역대 최대"
+   },
+   {
+    "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873114",
+    "title": "트럼프 \"관세 없는 미국은 웃음거리…한중일서 생산 시 엄청난 관세\""
+   },
+   {
+    "url": "https://biz.heraldcorp.com/article/10954828",
+    "title": "도쿄 지하철서 20대 中 남성이 밀쳐 19살 여대생 열차에 치여 숨져"
+   },
+   {
+    "url": "https://www.newspim.com/news/view/20261201001274",
+    "title": "젤렌스키 \"유럽 주둔 美 최고사령관과 회담… 안전보장 위한 세부 내용 채워지고 있어\""
+   },
+   {
+    "url": "https://www.spnews.co.kr/news/articleView.html?idxno=113106",
+    "title": "軍 \"겨울 접어들며 北 MDL 근접작업 인원 감소...예의 주시\""
+   },
+   {
+    "url": "https://www.dt.co.kr/article/12098267",
+    "title": "李대통령, 직속 '민생대전환위' 신설 지시…위원장에 우원식 지명"
+   },
+   {
+    "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008872044",
+    "title": "국민의힘, '언론 4법' 저지 토론회…\"청와대 하명 입법 막아낼 것\""
+   },
+   {
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=217963",
+    "title": "앤트로픽, 미공개 '클로드' 암호 연구 공개...\"실질적 위협 없어\""
+   },
+   {
+    "url": "https://www.hankyung.com/article/2026120128751",
+    "title": "'얼마나 털렸는지 감도 안 와'…해커들 설치는 이유 있었다"
+   },
+   {
+    "url": "https://view.asiae.co.kr/article/2026120111272246561",
+    "title": "\"인류 통제 벗어난 '초지능' 개발 안하는 게 낫다\"(종합)"
+   },
+   {
+    "url": "https://animeanime.jp/article/2026/12/01/105257.html",
+    "title": "코믹시모아발 하트풀 성장 군상극 '영구지명 부탁합니다!' TV 애니화! 특보 PV 공개"
+   },
+   {
+    "url": "https://www.starnewskorea.com/movie/2026/12/01/2026120112361845074",
+    "title": "군대도 버거운데 이번엔 귀신..호러 코미디 '신병 더 무비' 온다"
+   },
+   {
+    "url": "https://isplus.com/article/view/isp202612010024",
+    "title": "한효주♥공명, 크리스마스에 설레는 로맨스로 복귀… “야구, 하고 싶어요?”"
    }
   ]
  }
