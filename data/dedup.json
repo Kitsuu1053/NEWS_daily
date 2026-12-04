@@ -1,68 +1,6 @@
 {
  "retention_days": 7,
  "days": {
-  "2026-11-28": [
-   {
-    "url": "https://www.fnnews.com/news/202611280329020279",
-    "title": "[뉴욕증시] 앤스로픽 11% 폭등 속 일제히 상승…나스닥, 주간 6.7%↑"
-   },
-   {
-    "url": "https://www.ddaily.co.kr/page/view/2026112712365627743",
-    "title": "“공매도 이상 징후 없다”…정부, 증시 변동성 확대에 대응태세 유지"
-   },
-   {
-    "url": "https://www.newspim.com/news/view/20261127000678",
-    "title": "이재용 회장 '4488억원'…삼성전자 30조원 푼다"
-   },
-   {
-    "url": "https://newspim.com/news/view/20261128000010",
-    "title": "트럼프, 소셜미디어에 '거부권의 대부' 이미지 게시…민주당에 경고"
-   },
-   {
-    "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01846646645649984",
-    "title": "日, 5년간 방위비 362조→474조원으로 대폭 증액"
-   },
-   {
-    "url": "https://www.newspim.com/news/view/20261127001334",
-    "title": "인도 \"美 무역협상 타결 임박\"...트럼프 '25% 관세 폭탄' 예고 이틀 만"
-   },
-   {
-    "url": "https://www.segye.com/newsView/20261127502779",
-    "title": "아파치 가동률 저하에 국산 헬기 결함…육군 공격헬기 전력공백 우려 [박수찬의 軍]"
-   },
-   {
-    "url": "https://www.etoday.co.kr/news/view/2654086",
-    "title": "법사위, 이용철 청문보고서 與 주도 채택…국힘 '지명 철회' 반발"
-   },
-   {
-    "url": "https://www.dailian.co.kr/news/view/1720757/%EB%AF%BC%EC%A3%BC%EB%8B%B9-%EC%B5%9C%EB%AF%BC%ED%9D%AC-%EB%8B%B9%EC%9B%90%EA%B6%8C-2%EB%85%84-%EC%A0%95%EC%A7%80-%EC%A4%91%EC%A7%95-2026",
-    "title": "민주당, 최민희에 '당원권 2년 정지 중징계'…崔 \"수용하기 어렵다\" (종합)"
-   },
-   {
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=217847",
-    "title": "앤트로픽, MCP 서버에 '스킬' 도입…에이전트에 업무 노하우 전달"
-   },
-   {
-    "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261127010010712",
-    "title": "머스크도 이재용 회장에 공장 보증 제안…메모리 확보전, 선급금까지 등장"
-   },
-   {
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=217869",
-    "title": "중국 기업, 미국 법인 통해 엔비디아 첨단 AI 칩 확보…또 다른 규제 허점"
-   },
-   {
-    "url": "https://dengekionline.com/article/202611/95258",
-    "title": "【이세계×상어】『이세계 식멸의 상어』 애니화 결정! 대량의 '상어'가 넘쳐나는 축하 코멘트 도착"
-   },
-   {
-    "url": "https://www.etoday.co.kr/news/view/2653941",
-    "title": "심은경·박호산·김준한 ‘밤을 기다리는 사람들’, 12월 개봉 확정"
-   },
-   {
-    "url": "https://www.newsen.com/news_view.php?uid=202611271557052410",
-    "title": "고스트나인 이진우, 이민호와 버추얼 아이돌 된다…‘버츄얼 러브’ 캐스팅"
-   }
-  ],
   "2026-11-30": [
    {
     "url": "https://www.fnnews.com/news/202611290700578617",
@@ -371,6 +309,68 @@
    {
     "url": "https://m.dailian.co.kr/news/view/1721998/",
     "title": "신작 시연부터 OST 공연까지…AGF서 K-서브컬처 팬덤 경쟁 예고"
+   }
+  ],
+  "2026-12-05": [
+   {
+    "url": "https://www.khan.co.kr/article/202612050736001/",
+    "title": "뉴욕증시, 엔비디아·오픈AI 악재에 일제히 하락…나스닥 2.37%↓"
+   },
+   {
+    "url": "https://www.dailian.co.kr/news/view/1723399/%EC%88%98%EC%B6%9C-1%EC%A1%B0-%EB%8B%AC%EB%9F%AC-%EC%8B%9C%EB%8C%80-%EC%A0%9C%ED%92%88-%EB%84%98%EC%96%B4-%ED%95%A8%EA%BB%98-2026",
+    "title": "수출 1조 달러 시대, '제품 수출' 넘어 '함께 성장' 무역으로"
+   },
+   {
+    "url": "https://view.asiae.co.kr/article/2026120420584016925",
+    "title": "OECD, 올해 한국 성장률 전망치 3.8%·내년 3.1%로 상향…잠재성장률도 2%대 반등 전망"
+   },
+   {
+    "url": "https://www.etoday.co.kr/news/view/2657210",
+    "title": "트럼프 \"반도체 지배하는 자가 미래 지배\"…TSMC 美 공장 기공식서 연설"
+   },
+   {
+    "url": "https://www.segye.com/newsView/20261204512375",
+    "title": "일본 ‘고령자=65세’ 기준 상향 검토…한국은 정년·연금·노인 나이 제각각 [일본은 지금]"
+   },
+   {
+    "url": "https://www.fnnews.com/news/202612042142380800",
+    "title": "투스크 폴란드 총리, 7~9일 방중해 시진핑 면담…우크라 종전·미중러 회담 논의 주목"
+   },
+   {
+    "url": "https://www.khan.co.kr/article/202612040954001/",
+    "title": "김규하 합참의장 후보자 “북·중·러 안보 협력, 심각하게 보고 있어···중·러와 군사협의 중요”"
+   },
+   {
+    "url": "https://www.seoul.co.kr/news/politics/2026/12/04/20261204500232",
+    "title": "MB “지 분수도 모르고 대선 생각”…국힘에 단합 주문"
+   },
+   {
+    "url": "https://view.asiae.co.kr/article/2026120410450383037",
+    "title": "與 \"12월 임시국회 소집해 민생 입법 처리\""
+   },
+   {
+    "url": "https://www.aitimes.kr/news/articleView.html?idxno=43042",
+    "title": "클라우드 밖으로 나온 프런티어 AI…AWS·앤트로픽, 기업 자체 데이터센터에 ‘클로드’ 공급"
+   },
+   {
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209965",
+    "title": "심리상담 플랫폼 트로스트 해킹…정신과 진료 경험·상담사 메모·감정일기까지 유출"
+   },
+   {
+    "url": "https://www.ddaily.co.kr/page/view/2026120506252655423",
+    "title": "EU, 앤트로픽·오픈AI 조사 착수 전망…AI 에이전트 해킹 사고 겨냥"
+   },
+   {
+    "url": "https://www.news1.kr/it-science/game-review/6376345",
+    "title": "네이버웹툰, AGF 2026 참가…'투신전생기' 애니·게임 내년 공개"
+   },
+   {
+    "url": "https://www.slist.kr/news/articleView.html?idxno=785730",
+    "title": "류승룡·박해준 '정가네', 내년 1월 13일 개봉…앙숙 형제의 티저 공개"
+   },
+   {
+    "url": "https://www.wikitree.co.kr/articles/1179038",
+    "title": "시청률 15% 찍고 '시즌2'로 돌아온 한국 드라마, 10년 만에 드디어 뜬다"
    }
   ]
  }
