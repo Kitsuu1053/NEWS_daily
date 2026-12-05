@@ -1,0 +1,262 @@
+{
+ "date": "2026-12-06",
+ "weather": {
+  "min": 9,
+  "max": 14,
+  "am_text": "흐림",
+  "am_icon": "cloud",
+  "pm_text": "흐리고 가끔 비",
+  "pm_icon": "rain",
+  "humidity": null,
+  "rain": "5mm 미만",
+  "pm10": "좋음",
+  "pm25": "좋음",
+  "ext": {
+   "pop_am": null,
+   "pop_pm": 60,
+   "feels": null,
+   "wind": null,
+   "uv": null,
+   "vs_yday": null
+  }
+ },
+ "markets": null,
+ "sectors": [
+  {
+   "id": "econ",
+   "articles": [
+    {
+     "fixed": true,
+     "tag1": "증시",
+     "tag2": "코스피",
+     "source": "한국경제",
+     "time": "12.06 08:00",
+     "title": "'오픈AI 쇼크'…코스피, FOMC·네 마녀의 날은 버틸까 [주간전망]",
+     "url": "https://hankyung.com/article/2026120512526",
+     "summary": "오픈AI 실적 부진 우려로 AI 투자심리가 흔들린 가운데 다음 주 증시는 미국 FOMC 금리 결정과 선물·옵션 동시만기일이 변수다. NH투자증권은 코스피 예상 범위를 5000~5900으로 제시했다. 미국 11월 일자리가 6000명 줄고 엔비디아가 7.81% 급락한 점도 부담으로 꼽혔다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://img.hankyung.com/photo/202612/ZA.46499241.1.jpg"
+    },
+    {
+     "fixed": true,
+     "tag1": "정책",
+     "tag2": "관세",
+     "source": "아시아투데이",
+     "time": "12.02 09:46",
+     "title": "정부, 88개 품목 관세 인하…고유가·中 저가 공세 대응",
+     "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261202010000688",
+     "summary": "재정경제부가 2027년 정기 탄력관세 운용계획을 내놓고 내년 88개 수입 품목의 관세를 낮추기로 했다. 지원액은 9278억원으로 에너지·식품원료와 철강·석유화학·자동차 등 위기산업에 집중된다. 고유가와 중국발 저가 공세에 대응하려는 조치로 내년 1월 1일 시행된다.",
+     "age": "4일 전",
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://img.asiatoday.co.kr/file/2026y/12m/02d/2026120201000150000006881.jpg"
+    },
+    {
+     "fixed": false,
+     "tag1": "금융",
+     "tag2": "가계대출",
+     "source": "파이낸셜뉴스",
+     "time": "12.06 05:50",
+     "title": "5대 은행 중 2곳 가계대출 연간 목표 초과…대출 조이기 지속",
+     "url": "https://www.fnnews.com/news/202612060550329734",
+     "summary": "12월 3일 기준 5대 은행 중 2곳의 가계대출 증가액이 연간 관리 목표를 넘었다. 한 곳은 7000억원 이상, 다른 곳은 약 2600억원 초과했다. 5대 은행 잔액은 651조7835억원이며, 목표를 못 지키면 내년 한도 협의에서 불이익을 받을 수 있어 대출 관리가 이어지고 있다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://image.fnnews.com/resource/media/image/2026/12/06/202612060550308739_e.jpg"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "articles": [
+    {
+     "fixed": true,
+     "tag1": "미국",
+     "tag2": "관세",
+     "source": "파이낸셜뉴스",
+     "time": "12.05 13:50",
+     "title": "트럼프 \"미국에 공장 안 지으면 300% 관세\"...한국도 포함",
+     "url": "https://www.fnnews.com/news/202612051340546900",
+     "summary": "트럼프 대통령이 4일(현지시간) 레이건국방포럼 기조연설에서 미국에 공장을 짓거나 고용하지 않고 제품을 팔면 업종에 따라 100~300% 관세를 물리겠다고 경고했다. 관세로 미국을 괴롭힌 나라로 한국도 거론했다. 연설에서는 이란 전쟁과 이민 정책도 언급했다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://image.fnnews.com/resource/media/image/2026/12/05/202612051326565803_e.jpg"
+    },
+    {
+     "fixed": true,
+     "tag1": "일본",
+     "tag2": "안보",
+     "source": "세계일보",
+     "time": "12.05 13:52",
+     "title": "‘核금지’ 빗장 풀고 군비 증강까지… 갈림길에 선 日 안보정책 [세계는 지금]",
+     "url": "https://www.segye.com/newsView/20261202521609",
+     "summary": "총리 지시로 일본이 안보 3대 문서를 연내 개정하며 비핵 3원칙 재검토와 핵잠수함 보유를 논의하고 있다. 각의 결정은 12월 중하순으로 예상된다. 방위비는 현행 43조엔 계획에 방위성이 80조엔을 요구했고 여당은 60조엔 미만은 부족하다는 입장이나 재원은 미정이다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://www.segye.com/content/image/2026/12/03/20261203519370.jpg"
+    },
+    {
+     "fixed": true,
+     "tag1": "이란",
+     "tag2": "외교",
+     "source": "SBS 뉴스",
+     "time": "12.06 06:28",
+     "title": "이란 외무 \"미국과의 상황 언제든 통제불능 될 수 있어\"",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879366",
+     "summary": "이란 외무장관이 5일 카타르 도하 포럼에서 미국과의 관계는 신뢰가 쌓일 때까지 위험하며 언제든 통제불능이 될 수 있다고 경고했다. 협상의 다음 단계는 미국에 달렸고 지난 6월 양해각서를 토대로 한 종전 제안은 유효하다고 밝혔다. 카타르는 양국 사이를 중재해 왔다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://img.sbs.co.kr/newimg/news/20261206/202247438_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "politics",
+   "articles": [
+    {
+     "fixed": true,
+     "tag1": "국방",
+     "tag2": "방산",
+     "source": "세계일보",
+     "time": "12.05 05:13",
+     "title": "한·미 방산협력, 실질적 성과 창출 단계로...방사청·CSIS 컨퍼런스",
+     "url": "https://www.segye.com/newsView/20261204504590",
+     "summary": "방위사업청과 미국 CSIS가 3일(현지시간) 워싱턴에서 '2026 방사청-CSIS 컨퍼런스'를 열었다. 방사청장 직무대리는 조선 협력과 미 육군 차륜형 자주포 사업 사례를 들며 중소기업 참여 확대를 주문했고, 비공개 세션에서는 한·미 함정 건조 협력과 핵심 부품 공급망 확대를 논의했다.",
+     "age": "1일 전",
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://www.segye.com/content/image/2026/12/04/20261204504589.jpg"
+    },
+    {
+     "fixed": false,
+     "tag1": "국회",
+     "tag2": "인사청문",
+     "source": "글로벌이코노믹",
+     "time": "12.05 17:54",
+     "title": "한준호 학력 논란 공방 지속…국민의힘 \"고발 준비\" 민주당 \"무리한 정치 공세\"",
+     "url": "https://www.g-enews.com/article/Politics/2026/12/202612051752332838139bf6e4b2_1",
+     "summary": "국민의힘이 한준호 행정안전부 장관 후보자의 학력·이력 허위 의혹을 제기하며 자진 사퇴와 지명 철회를 요구했다. 허위공문서 작성·행사 등 혐의로 고발을 준비 중이라고 밝혔고, 민주당은 후보 측이 누락 경위를 해명하고 정정했다며 무리한 정치 공세라고 반박했다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=2026120517531901457139bf6e4b2122458498.jpg"
+    },
+    {
+     "fixed": false,
+     "tag1": "대통령실",
+     "tag2": "여야 공방",
+     "source": "OBS경인TV",
+     "time": "12.05 17:02",
+     "title": "국힘 \"이재명 대통령 '극과 극 통해' 글에…후안무치\"",
+     "url": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546103",
+     "summary": "이재명 대통령이 SNS에 사익을 좌우 가치로 포장하는 극좌·극우 선동의 '사익 연합'을 경계해야 한다는 글을 올렸다. 국민의힘은 '후안무치'라며 비판했고, 당 대표는 대통령 재판 재개를 요구했으며 나경원 의원도 SNS로 반박했다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://cdn.obsnews.co.kr/news/thumbnail/202612/1546103_745172_240_v150.jpg"
+    }
+   ]
+  },
+  {
+   "id": "it",
+   "articles": [
+    {
+     "fixed": true,
+     "tag1": "AI",
+     "tag2": "보안",
+     "source": "AI타임스",
+     "time": "12.05 10:38",
+     "title": "오픈AI·앤트로픽 보안 수준 5단계 중 3단계 불과…중국 해킹에 취약",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218131",
+     "summary": "파이낸셜타임스가 4일(현지시간) 소식통을 인용해 오픈AI와 앤트로픽의 보안 수준이 랜드연구소 5단계 기준의 3단계(SL3) 이하라고 보도했다. 국가 지원 해커 공격을 막으려면 SL4 이상이 필요하다. 앤트로픽은 최근 차세대 모델 사전학습을 6주 이상 미루고 보안 인력을 늘리기로 했다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://cdn.aitimes.com/news/photo/202612/218131_222589_1141.jpg"
+    },
+    {
+     "fixed": true,
+     "tag1": "IT",
+     "tag2": "반도체",
+     "source": "서울신문",
+     "time": "12.05 15:58",
+     "title": "트럼프 압박에도…SK하닉, 60조원 美 투자계획 철회한 이유",
+     "url": "https://www.seoul.co.kr/news/international/2026/12/05/20261205500022",
+     "summary": "SK하이닉스의 미국 자회사 솔리다임이 뉴욕주 마시에 낸드플래시 공장 2곳을 지으려던 계획을 철회하고 3일 현지 정부에 통보했다. 로이터는 건설비를 450억달러(약 59조4000억원)로 추산했다. 미 상무부의 중국 다롄 공장 장비 반입 불허와 낸드 가격 하락이 배경으로 꼽히며, 회사는 확정된 계획이 없다는 입장이다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://img.seoul.co.kr//img/upload/2026/12/05/SSC_20261205155827_O2.jpg.webp"
+    },
+    {
+     "fixed": false,
+     "tag1": "AI",
+     "tag2": "초지능",
+     "source": "AI타임스",
+     "time": "12.05 17:49",
+     "title": "AI 재귀적 자기개선 이미 시작…6~18개월 내 초지능 등장 가능성",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218142",
+     "summary": "마이크로소프트 AI CEO가 AI의 재귀적 자기개선이 이미 시작됐다고 밝혔고, MIRI 소장은 6~18개월 안에 급격한 자기개선이 나타날 수 있다고 내다봤다. METR은 앤트로픽 모델의 능력 개선 속도가 이전보다 약 2배 빨라졌다고 추정했다. MS AI CEO는 모든 모델의 출시 전 안전성 검증 의무화를 제안했다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://cdn.aitimes.com/news/photo/202612/218142_222604_5244.png"
+    }
+   ]
+  },
+  {
+   "id": "culture",
+   "articles": [
+    {
+     "fixed": true,
+     "tag1": "게임",
+     "tag2": "출시 확정",
+     "source": "게임메카",
+     "time": "12.05 14:34",
+     "title": "심해탐험 액션 어드벤처 '던 오브 디 어비스' 12월 출시",
+     "url": "https://www.gamemeca.com/view.php?gid=1784920",
+     "summary": "인디 개발사 혼빌 스튜디오가 심해를 무대로 한 2D 횡스크롤 액션 어드벤처 '던 오브 디 어비스'를 12월 중 스팀으로 출시한다. 적의 공격을 역이용하는 공명 전투와 총기·꼬리 근접무기 조합이 특징이며, 보스를 쓰러뜨리면 그 능력을 본뜬 특수 무기를 얻는다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://cdn.gamemeca.com/gmdata/0001/784/920/gm919212_thumb___.webp"
+    },
+    {
+     "fixed": true,
+     "tag1": "블루아카이브",
+     "tag2": "업데이트",
+     "source": "루리웹",
+     "time": "12.04 18:08",
+     "title": "[블루 아카이브] 12/8(화) 업데이트 정기점검 예정 안내",
+     "url": "https://bbs.ruliweb.com/mobile/board/320108/read/2298082",
+     "summary": "블루 아카이브 한국 서버가 12월 8일 오전 11시부터 오후 4시까지 업데이트 정기점검을 하고 보상으로 청휘석 600개를 준다. 이 점검으로 세나(사복) 등 픽업 모집과 '팬데믹 해저드' 스토리 이벤트, 5주년 로그인 보너스가 끝나며, 새 콘텐츠 내용은 추후 공지된다.",
+     "age": "1일 전",
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://dszw1qtcnsa5e.cloudfront.net/community/20261203/864914d4-e475-4c23-b310-abb786d299dd/%EC%83%81%EB%8B%A8%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8.png"
+    },
+    {
+     "fixed": true,
+     "tag1": "블루아카이브",
+     "tag2": "굿즈",
+     "source": "인벤",
+     "time": "12.04 22:18",
+     "title": "[포토] AGF 2026 블루 아카이브 굿즈 총정리, 선생님이 방문해야 할 부스는?",
+     "url": "https://www.inven.co.kr/webzine/news/?news=324242",
+     "summary": "12월 4~6일 킨텍스에서 열리는 AGF 2026의 블루 아카이브 공식 굿즈 판매 부스가 정리됐다. 굿스마일컴퍼니는 아루·히나·아코 피규어와 넨도로이드 5종, 카도카와는 아크릴 스탠드·의류, 학산문화사는 TCG 스타터 덱 3종을 선보이며, 기사는 현장 판매만 안내했다.",
+     "age": "1일 전",
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://static.inven.co.kr/column/2026/12/04/news/i1248092808.png"
+    }
+   ]
+  }
+ ],
+ "_meta_line": "49주차 · 65회차 브리핑"
+}
