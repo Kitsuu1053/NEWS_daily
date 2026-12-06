@@ -1,68 +1,6 @@
 {
  "retention_days": 7,
  "days": {
-  "2026-11-30": [
-   {
-    "url": "https://www.fnnews.com/news/202611290700578617",
-    "title": "코스피, 5000선 재탈환 나설까…젠슨 황 청문회 '분수령'[주간증시전망]"
-   },
-   {
-    "url": "https://www.segye.com/newsView/20261129510697",
-    "title": "李 “핵심지 집값 황당할 정도로 하락… 폭락 땐 공공 매입 검토” [李, 기자단과 산행 후 간담회]"
-   },
-   {
-    "url": "https://www.newspim.com/news/view/20261129000120",
-    "title": "'K-뷰티 수출기업' 10년새 4배 증가…미국·일본 등으로 수출 다변화"
-   },
-   {
-    "url": "https://www.newspim.com/news/view/20261130000039",
-    "title": "트럼프 코인 하루 새 반토막…'월드리버티' 사상 최저로 추락"
-   },
-   {
-    "url": "https://www.g-enews.com/article/Global-Biz/2026/11/202611300232483925e7e8286d56_1",
-    "title": "日銀 12월 금리 인상 확률 70% 상회…경기 냉각 부작용 고심"
-   },
-   {
-    "url": "https://www.khan.co.kr/article/202611300727001/",
-    "title": "스페인 총선서 보수·극우 연정 과반 확보···8년 만에 정권 교체 눈앞"
-   },
-   {
-    "url": "https://www.seoul.co.kr/news/politics/north/2026/11/30/20261130001007",
-    "title": "김정은 방중 징후 포착… G20 앞두고 북중 정상회담 임박"
-   },
-   {
-    "url": "https://www.news1.kr/politics/president/6369679",
-    "title": "李대통령, 특검 임명 시사·조희대는 거리두기…부동산엔 '급락 경고'(종합)"
-   },
-   {
-    "url": "https://www.newspim.com/news/view/20261129000087",
-    "title": "與 152명 의원 공동성명 발표…\"당내 갈등 끝내야\""
-   },
-   {
-    "url": "https://www.aipostkorea.com/news/articleView.html?idxno=13405",
-    "title": "\"클로드가 내 연구를 몰래 망쳤다\"…앤트로픽 AI '사보타주' 의혹에 실리콘밸리 발칵"
-   },
-   {
-    "url": "https://news1.kr/it-science/security-hacking/6369523",
-    "title": "진짜 등기로 가짜 집배원 전화할라…우체국 해킹, 표적형 피싱 비상"
-   },
-   {
-    "url": "https://zdnet.co.kr/view/?no=20261129094052",
-    "title": "일본도 독자 AI 키운다…국방·제조 강국 굳히기 시동"
-   },
-   {
-    "url": "https://www.g-enews.com/article/Global-Biz/2026/11/2026112907110177822bd56fbc3c_1",
-    "title": "제네시스 G70, 2027년형 북미 V6 제외와 후속 모델 미확정 갈림길"
-   },
-   {
-    "url": "https://www.g-enews.com/article/Global-Biz/2026/11/2026113007031492352bd56fbc3c_1",
-    "title": "광저우 오토쇼 신차 115대 쏟아졌지만 신흥 전기차 4사는 신모델 없이 수익성 재정비"
-   },
-   {
-    "url": "https://daily.hankooki.com/news/articleView.html?idxno=1429677",
-    "title": "[보령소식] 보령머드축제 포스터 공모전 개최…12월 18일까지 접수 외"
-   }
-  ],
   "2026-12-01": [
    {
     "url": "https://www.newspim.com/news/view/20261130001050",
@@ -433,6 +371,68 @@
    {
     "url": "https://www.inven.co.kr/webzine/news/?news=324242",
     "title": "[포토] AGF 2026 블루 아카이브 굿즈 총정리, 선생님이 방문해야 할 부스는?"
+   }
+  ],
+  "2026-12-07": [
+   {
+    "url": "https://view.asiae.co.kr/article/2026120704261107428",
+    "title": "트럼프, 12월 FOMC 앞두고 \"대폭 금리 인하해야\""
+   },
+   {
+    "url": "https://view.asiae.co.kr/article/2026120708273086601",
+    "title": "정부, 내년 1월 해외인증지원센터 신설…AI 맞춤형 컨설팅 도입"
+   },
+   {
+    "url": "https://www.newspim.com/news/view/20261206000144",
+    "title": "무협 \"내년 수출 1조4000억달러 전망\"…반도체가 절반 견인"
+   },
+   {
+    "url": "https://www.g-enews.com/article/World/2026/12/2026120621211958739a1f309431_1",
+    "title": "美, 이란 해상봉쇄에 월 10억달러 투입…민주당, 전쟁예산 차단 추진"
+   },
+   {
+    "url": "https://www.segye.com/newsView/20261206508930",
+    "title": "이제 일본 입국시 거부 당할 수 있다…입국카드에 ‘법령 지킬 의사’ 물어 [일본은 지금]"
+   },
+   {
+    "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008880142",
+    "title": "이스라엘 새 정부 선언…네타냐후 실각 초읽기"
+   },
+   {
+    "url": "https://m.sedaily.com/article/20123347",
+    "title": "한때 잘 나갔는데 어쩌다…\"100조 날아갔다\" K 방산에 무슨 일이"
+   },
+   {
+    "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003291829&PAGE_CD=N0002&CMPT_CD=M0112",
+    "title": "'용산 대통령실 시대' 진짜 끝... 이 대통령 부부, 이사했다"
+   },
+   {
+    "url": "https://www.dailian.co.kr/news/view/1723664/%EC%A0%95%EC%B2%AD%EB%9E%98-%EC%B5%9C%EA%B7%BC-%EB%AF%BC%EC%A3%BC%EB%8B%B9-%EB%AC%B4%EC%B1%85%EC%9E%84%EB%AC%B4%EB%8A%A5%EB%AC%B4%EA%B8%B0%EB%A0%A5%EC%A0%95-2026",
+    "title": "정청래 \"최근 민주당, 무책임·무능·무기력…정체성 바로 세우겠다\""
+   },
+   {
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218152",
+    "title": "앤트로픽, '페이블 5.2' 능가하는 미공개 모델 2개 공식 확인"
+   },
+   {
+    "url": "https://www.ddaily.co.kr/page/view/2026120707515329966",
+    "title": "NHN클라우드 광주리전 해킹…엔비디아 GPU 드라이버 취약점 악용"
+   },
+   {
+    "url": "https://www.fnnews.com/news/202612061821037037",
+    "title": "공소청 직원전용 복지포털 뚫렸다... 전현직 1만3927명 개인정보 유출"
+   },
+   {
+    "url": "https://www.g-enews.com/article/Economy/2026/12/2026120521012497209a1f309431_1",
+    "title": "美 전기차 가격 인하 1위 아이오닉5…제네시스·기아도 상위권"
+   },
+   {
+    "url": "https://www.g-enews.com/article/Economy/2026/12/2026120705181749912bd56fbc3c_1",
+    "title": "포드, 중국 전기차 공세·고비용 못 버티고 2028년 독일 쾰른 공장 문 닫는다"
+   },
+   {
+    "url": "https://www.segye.com/newsView/20261206504843",
+    "title": "롯데, 한·일 대학생 디자인 공모전 첫 개최…19개 팀 시상"
    }
   ]
  }
