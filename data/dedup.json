@@ -1,68 +1,6 @@
 {
  "retention_days": 7,
  "days": {
-  "2026-12-02": [
-   {
-    "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/02/20261202500005",
-    "title": "[서울데이터랩]미국 증시, 기술주·반도체 강세에 일제히 상승 마감…나스닥 1.31%↑"
-   },
-   {
-    "url": "https://www.segye.com/newsView/20261201516508",
-    "title": "한·일 통화스와프 체결… 100억弗 규모 3년 연장"
-   },
-   {
-    "url": "https://www.segye.com/newsView/20261201516521",
-    "title": "‘반도체의 힘’… 11월 수출액 1216억弗 역대 최대"
-   },
-   {
-    "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873114",
-    "title": "트럼프 \"관세 없는 미국은 웃음거리…한중일서 생산 시 엄청난 관세\""
-   },
-   {
-    "url": "https://biz.heraldcorp.com/article/10954828",
-    "title": "도쿄 지하철서 20대 中 남성이 밀쳐 19살 여대생 열차에 치여 숨져"
-   },
-   {
-    "url": "https://www.newspim.com/news/view/20261201001274",
-    "title": "젤렌스키 \"유럽 주둔 美 최고사령관과 회담… 안전보장 위한 세부 내용 채워지고 있어\""
-   },
-   {
-    "url": "https://www.spnews.co.kr/news/articleView.html?idxno=113106",
-    "title": "軍 \"겨울 접어들며 北 MDL 근접작업 인원 감소...예의 주시\""
-   },
-   {
-    "url": "https://www.dt.co.kr/article/12098267",
-    "title": "李대통령, 직속 '민생대전환위' 신설 지시…위원장에 우원식 지명"
-   },
-   {
-    "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008872044",
-    "title": "국민의힘, '언론 4법' 저지 토론회…\"청와대 하명 입법 막아낼 것\""
-   },
-   {
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=217963",
-    "title": "앤트로픽, 미공개 '클로드' 암호 연구 공개...\"실질적 위협 없어\""
-   },
-   {
-    "url": "https://www.hankyung.com/article/2026120128751",
-    "title": "'얼마나 털렸는지 감도 안 와'…해커들 설치는 이유 있었다"
-   },
-   {
-    "url": "https://view.asiae.co.kr/article/2026120111272246561",
-    "title": "\"인류 통제 벗어난 '초지능' 개발 안하는 게 낫다\"(종합)"
-   },
-   {
-    "url": "https://animeanime.jp/article/2026/12/01/105257.html",
-    "title": "코믹시모아발 하트풀 성장 군상극 '영구지명 부탁합니다!' TV 애니화! 특보 PV 공개"
-   },
-   {
-    "url": "https://www.starnewskorea.com/movie/2026/12/01/2026120112361845074",
-    "title": "군대도 버거운데 이번엔 귀신..호러 코미디 '신병 더 무비' 온다"
-   },
-   {
-    "url": "https://isplus.com/article/view/isp202612010024",
-    "title": "한효주♥공명, 크리스마스에 설레는 로맨스로 복귀… “야구, 하고 싶어요?”"
-   }
-  ],
   "2026-12-03": [
    {
     "url": "https://www.fnnews.com/news/202612030632185578",
@@ -433,6 +371,68 @@
    {
     "url": "https://www.inven.co.kr/webzine/news/?news=324280",
     "title": "캡콤 첫 국내 팝업, 12월 28일 용산서 개최"
+   }
+  ],
+  "2026-12-09": [
+   {
+    "url": "https://www.news1.kr/finance/market-exr/6380013",
+    "title": "코스피, 비반도체 순환매 2% 반등…외국인 1조 순매도[시황종합]"
+   },
+   {
+    "url": "https://www.etoday.co.kr/news/view/2658512",
+    "title": "당진·울산 AIDC 규제 완화…'16.4조' 현장대기 프로젝트 신속 가동"
+   },
+   {
+    "url": "https://www.fnnews.com/news/202612080858477607",
+    "title": "'반도체 초호황' 10월 경상흑자 503억불…전년비 6.6배 역대 2위"
+   },
+   {
+    "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=404884",
+    "title": "미 연방대법원, 비시민권자 투표 차단 권한 놓고 심리…주정부 선거 관리 권한 바뀌나"
+   },
+   {
+    "url": "https://www.news1.kr/world/international-economy/6379600",
+    "title": "日 경제 4개 분기 만에 역성장…3분기 GDP 연율 -0.8%로 하향"
+   },
+   {
+    "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261209010003353",
+    "title": "독일 AfD 지크문트, 작센안할트주 총리 선출…전후 첫 강경 우파 집권"
+   },
+   {
+    "url": "https://www.news1.kr/diplomacy/defense-diplomacy/6380272",
+    "title": "강신철 국방장관, 폴란드 국방차관 접견…상호군수지원 MOU 체결"
+   },
+   {
+    "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883486",
+    "title": "국민의힘, 민주당 조희대 탄핵안 공개에 \"모두 궤변…민심 회초리가 답\""
+   },
+   {
+    "url": "https://www.fnnews.com/news/202612081005156591",
+    "title": "한병도 \"9일 여야 합의 법안 처리해야, 野 협조해 달라\""
+   },
+   {
+    "url": "https://www.news1.kr/world/usa-canada/6380432",
+    "title": "암호체계 붕괴 우려에…앤트로픽, AI로 암호 해독 연구 금지"
+   },
+   {
+    "url": "https://www.segye.com/newsView/20261208515601",
+    "title": "돈 뜯기고 휴진까지… 중소병원 노린 신종 랜섬웨어 기승"
+   },
+   {
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218235",
+    "title": "구글, '나노 바나나 3' 출시…이미지 생성 넘어 전문 편집 도구로"
+   },
+   {
+    "url": "https://animeanime.jp/article/2026/12/08/105437.html",
+    "title": "겨울 애니 '신경 쓰이는 사람이 남자가 아니었다' OP에 Nirvana 'Breed' 쓴 본PV 공개! 츠다 켄지로·아마미 유리나·파이루즈 아이 목소리 첫 공개"
+   },
+   {
+    "url": "https://www.newspim.com/news/view/20261208000876",
+    "title": "하마구치 류스케 '열정' 첫 극장 개봉…'드라이브 마이 카'·'해피 아워' 재개봉"
+   },
+   {
+    "url": "https://www.newspim.com/news/view/20261209000085",
+    "title": "차승원·김도훈, 극과 극 능력치 공개…'은퇴요원+관리팀' 환장 케미 예고"
    }
   ]
  }

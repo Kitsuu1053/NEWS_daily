@@ -1,0 +1,353 @@
+{
+ "date": "2026-12-09",
+ "weather": {
+  "min": 5,
+  "max": 7,
+  "am_text": "흐리고 비",
+  "am_icon": "rain",
+  "pm_text": "흐리고 가끔 비, 한때 그침",
+  "pm_icon": "rain",
+  "rain": "5~10mm",
+  "humidity": null,
+  "pm10": null,
+  "pm25": null,
+  "ext": {
+   "pop_am": null,
+   "pop_pm": null,
+   "feels": null,
+   "wind": null,
+   "uv": null,
+   "vs_yday": null
+  }
+ },
+ "markets": [
+  {
+   "name": "코스피",
+   "value": "5,328.41",
+   "pct": 2.0,
+   "closes": [
+    4697.51,
+    4711.21,
+    4915.68,
+    5221.17,
+    5284.58,
+    5348.86,
+    5518.27,
+    5241.55,
+    5223.94,
+    5328.41
+   ],
+   "dates": [
+    "11.25",
+    "11.26",
+    "11.27",
+    "11.30",
+    "12.01",
+    "12.02",
+    "12.03",
+    "12.04",
+    "12.07",
+    "12.08"
+   ],
+   "ext": null
+  },
+  {
+   "name": "나스닥",
+   "value": "24,026.11",
+   "pct": 0.84,
+   "closes": [
+    23733.54,
+    23585.8,
+    24129.5,
+    24479.2,
+    24800.05,
+    24689.01,
+    24773.02,
+    24186.78,
+    23826.04,
+    24026.11
+   ],
+   "dates": [
+    "11.24",
+    "11.25",
+    "11.27",
+    "11.30",
+    "12.01",
+    "12.02",
+    "12.03",
+    "12.04",
+    "12.07",
+    "12.08"
+   ],
+   "ext": null
+  },
+  {
+   "name": "원/달러",
+   "value": "1,320.2",
+   "pct": 0.44,
+   "closes": [
+    1343.2,
+    1342.7,
+    1337.9,
+    1324.8,
+    1326.1,
+    1326.2,
+    1321.3,
+    1322.7,
+    1314.4,
+    1320.2
+   ],
+   "dates": [
+    "11.25",
+    "11.26",
+    "11.27",
+    "11.30",
+    "12.01",
+    "12.02",
+    "12.03",
+    "12.04",
+    "12.07",
+    "12.08"
+   ],
+   "ext": null
+  }
+ ],
+ "sectors": [
+  {
+   "id": "econ",
+   "articles": [
+    {
+     "fixed": true,
+     "tag1": "증시",
+     "tag2": "코스피",
+     "source": "뉴스1",
+     "time": "12.08 16:06",
+     "title": "코스피, 비반도체 순환매 2% 반등…외국인 1조 순매도[시황종합]",
+     "url": "https://www.news1.kr/finance/market-exr/6380013",
+     "summary": "코스피가 8일 104.47포인트(2.00%) 오른 5328.41에 마감했고 코스닥도 3.15% 뛴 729.53을 기록했다. 외국인은 1조50억원을 순매도했다. 장 초반 AI 업황 불안으로 밀렸지만 이차전지·철강·지주 등 비반도체주가 강세를 보이며 반등했다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://i3n.news1.kr/system/photos/2026/12/8/8253444/high.jpg"
+    },
+    {
+     "fixed": true,
+     "tag1": "정책",
+     "tag2": "기업투자",
+     "source": "이투데이",
+     "time": "12.09 08:00",
+     "title": "당진·울산 AIDC 규제 완화…'16.4조' 현장대기 프로젝트 신속 가동",
+     "url": "https://www.etoday.co.kr/news/view/2658512",
+     "summary": "정부가 9일 비상경제장관회의에서 세 번째 현장중심 기업투자·혁신 지원방안을 내놓고 16.4조원 규모 투자를 앞당기기로 했다. 당진·울산에 각 7조원 규모 AI 데이터센터가 들어서도록 입지 규제를 풀고, 음성 전력반도체 공장 용수도 지원한다. 4차 방안은 내년 1분기에 나온다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": null
+    },
+    {
+     "fixed": false,
+     "tag1": "경제",
+     "tag2": "경상수지",
+     "source": "파이낸셜뉴스",
+     "time": "12.08 09:02",
+     "title": "'반도체 초호황' 10월 경상흑자 503억불…전년비 6.6배 역대 2위",
+     "url": "https://www.fnnews.com/news/202612080858477607",
+     "summary": "한국은행이 8일 발표한 10월 국제수지에서 경상수지가 503억6000만달러 흑자로 9월에 이어 역대 두 번째 규모를 기록했다. 상품 수출은 1년 전보다 100.5% 늘었고 반도체는 257.5% 급증했다. 1~10월 누적 흑자는 3910억달러로 지난해 같은 기간의 약 4.3배다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://image.fnnews.com/resource/media/image/2026/12/06/202612061100535139_e.jpg"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "articles": [
+    {
+     "fixed": true,
+     "tag1": "미국",
+     "tag2": "대법원",
+     "source": "파이낸스투데이",
+     "time": "12.09 08:09",
+     "title": "미 연방대법원, 비시민권자 투표 차단 권한 놓고 심리…주정부 선거 관리 권한 바뀌나",
+     "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=404884",
+     "summary": "미국 연방대법원이 유권자 등록 때 시민권 증명을 요구하는 애리조나주 법을 둘러싼 공화당전국위원회(RNC) 대 '미 파밀리아 보타' 사건 심리에 들어갔다. 1993년 전국유권자등록법이 주정부의 시민권 확인과 명부 삭제를 제한하는지가 쟁점이며, 판결은 내년 6월 말쯤 나올 전망이다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://cdn.fntoday.co.kr/news/thumbnail/202612/404884_327568_1710_v150.jpg"
+    },
+    {
+     "fixed": true,
+     "tag1": "일본",
+     "tag2": "경제",
+     "source": "뉴스1",
+     "time": "12.08 11:38",
+     "title": "日 경제 4개 분기 만에 역성장…3분기 GDP 연율 -0.8%로 하향",
+     "url": "https://www.news1.kr/world/international-economy/6379600",
+     "summary": "일본 내각부가 3분기 실질 GDP를 전기 대비 -0.2%, 연율 -0.8%로 고쳐 발표해 속보치(-0.1%)보다 낮췄다. 4개 분기 만의 역성장이다. 설비투자는 1.8% 늘었지만 주택투자와 수출이 부진했고 개인소비도 0.2% 줄어 내수 약세가 이어졌다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://i3n.news1.kr/system/photos/2026/12/8/8252697/high.jpg"
+    },
+    {
+     "fixed": true,
+     "tag1": "독일",
+     "tag2": "정치",
+     "source": "아시아투데이",
+     "time": "12.09 03:42",
+     "title": "독일 AfD 지크문트, 작센안할트주 총리 선출…전후 첫 강경 우파 집권",
+     "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261209010003353",
+     "summary": "독일대안당(AfD) 원내대표가 8일 작센안할트주 의회 2차 투표에서 재적 83명 중 44표를 얻어 주총리로 뽑혔다. 2차대전 이후 독일에서 강경 우파 정당이 주정부를 이끄는 첫 사례다. AfD는 9월 주의회 선거에서 43.8%를 얻어 39석을 확보했다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://img.asiatoday.co.kr/file/2026y/12m/09d/2026120901000661600033531.jpg"
+    }
+   ]
+  },
+  {
+   "id": "politics",
+   "articles": [
+    {
+     "fixed": true,
+     "tag1": "국방",
+     "tag2": "방산",
+     "source": "뉴스1",
+     "time": "12.08 18:12",
+     "title": "강신철 국방장관, 폴란드 국방차관 접견…상호군수지원 MOU 체결",
+     "url": "https://www.news1.kr/diplomacy/defense-diplomacy/6380272",
+     "summary": "강신철 국방장관이 8일 고양에서 열린 지상군 방산전시회 K-DEX 현장에서 폴란드 국방차관을 만나 상호군수지원 양해각서를 맺었다. 양국은 군수 분야 협력 기반을 마련하고 협력 심화와 새 분야 발굴을 논의하기로 했다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://i3n.news1.kr/system/photos/2026/12/8/8253689/high.jpg"
+    },
+    {
+     "fixed": false,
+     "tag1": "국회",
+     "tag2": "탄핵",
+     "source": "SBS 뉴스",
+     "time": "12.08 18:12",
+     "title": "국민의힘, 민주당 조희대 탄핵안 공개에 \"모두 궤변…민심 회초리가 답\"",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883486",
+     "summary": "민주당이 8일 의원총회에서 260여 쪽 분량의 조희대 대법원장 탄핵소추안을 공개했고, 국민의힘은 법률 위반을 입증하지 못한 궤변이라고 반발했다. 탄핵안은 9일 본회의에 보고될 예정이며, 국민의힘은 반박 보고서와 장외집회 등 대응에 나섰다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://img.sbs.co.kr/newimg/news/20261208/202248183_1280.jpg"
+    },
+    {
+     "fixed": false,
+     "tag1": "국회",
+     "tag2": "민주당",
+     "source": "파이낸셜뉴스",
+     "time": "12.08 10:23",
+     "title": "한병도 \"9일 여야 합의 법안 처리해야, 野 협조해 달라\"",
+     "url": "https://www.fnnews.com/news/202612081005156591",
+     "summary": "더불어민주당 원내대표가 8일 원내대책회의에서 9일 정기국회 마지막 본회의 때 여야 합의 법안을 처리하자고 국민의힘에 요청했다. 수능 부정행위자 응시 제한을 1년에서 10년으로 늘리는 법안 등 법사위 심의 대상이 154건이라며, 22대 국회 필리버스터가 36건에 이른다고 지적했다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://image.fnnews.com/resource/media/image/2026/12/08/202612080953428240_e.jpg"
+    }
+   ]
+  },
+  {
+   "id": "it",
+   "articles": [
+    {
+     "fixed": true,
+     "tag1": "AI",
+     "tag2": "앤트로픽",
+     "source": "뉴스1",
+     "time": "12.09 06:11",
+     "title": "암호체계 붕괴 우려에…앤트로픽, AI로 암호 해독 연구 금지",
+     "url": "https://www.news1.kr/world/usa-canada/6380432",
+     "summary": "앤트로픽이 자사 AI 모델을 암호 해독 연구에 쓰지 못하도록 금지했다. 새 해독법 개발, 기존 기법 개선, 양자내성암호 연구가 대상이며 승인된 보안 전문가도 예외가 없다. AI가 디지털 보안의 근간인 암호 체계를 무너뜨릴 수 있다는 우려에 따른 조치다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://i3n.news1.kr/system/photos/2026/10/6/8145007/high.jpg"
+    },
+    {
+     "fixed": true,
+     "tag1": "IT",
+     "tag2": "보안",
+     "source": "세계일보",
+     "time": "12.08 19:23",
+     "title": "돈 뜯기고 휴진까지… 중소병원 노린 신종 랜섬웨어 기승",
+     "url": "https://www.segye.com/newsView/20261208515601",
+     "summary": "신종 랜섬웨어 '나이트스파이어'가 중소 병·의원을 노려 휴진 피해까지 냈다. 경찰은 의료기관 사건 20여 건을 수사 중이며 해커가 136곳에 침입해 공격을 준비한 사실도 확인했다. 해커는 빼낸 자료 유포를 빌미로 매출의 10% 수준을 요구했다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://www.segye.com/content/image/2026/12/08/20261208517298.jpg"
+    },
+    {
+     "fixed": false,
+     "tag1": "AI",
+     "tag2": "이미지 생성",
+     "source": "AI타임스",
+     "time": "12.09 05:52",
+     "title": "구글, '나노 바나나 3' 출시…이미지 생성 넘어 전문 편집 도구로",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218235",
+     "summary": "구글이 8일(현지시간) 이미지 모델 '나노 바나나 3'를 내놨다. 이미지를 배경·인물·글자 등 레이어로 나눠 편집하고 SVG로 내보낼 수 있으며 최대 8K까지 키울 수 있다. 제미나이 앱과 API에 바로 적용되고 어도비 파이어플라이에도 들어간다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://cdn.aitimes.com/news/photo/202612/218235_222734_439.png"
+    }
+   ]
+  },
+  {
+   "id": "culture",
+   "articles": [
+    {
+     "fixed": true,
+     "tag1": "애니",
+     "tag2": "PV 공개",
+     "source": "아니메!아니메!",
+     "time": "12.08 11:55",
+     "title": "겨울 애니 '신경 쓰이는 사람이 남자가 아니었다' OP에 Nirvana 'Breed' 쓴 본PV 공개! 츠다 켄지로·아마미 유리나·파이루즈 아이 목소리 첫 공개",
+     "url": "https://animeanime.jp/article/2026/12/08/105437.html",
+     "summary": "아라이 스미코 원작 TV 애니 '신경 쓰이는 사람이 남자가 아니었다'의 본PV가 나왔다. 오프닝은 Nirvana의 'Breed', 엔딩은 오토하의 'NO DOUBT'다. CloverWorks가 제작하며 2027년 1월 8일 일본 닛폰TV 계열에서 방송을 시작한다.",
+     "age": null,
+     "orig": "冬アニメ「気になってる人が男じゃなかった」OP・Nirvana「Breed」使用の本PV公開！津田健次郎、天海由梨奈、ファイルーズあいのボイス初披露",
+     "deadline": null,
+     "thumb": "https://animeanime.jp/imgs/ogp_f/964897.jpg"
+    },
+    {
+     "fixed": true,
+     "tag1": "영화",
+     "tag2": "개봉",
+     "source": "뉴스핌",
+     "time": "12.08 16:01",
+     "title": "하마구치 류스케 '열정' 첫 극장 개봉…'드라이브 마이 카'·'해피 아워' 재개봉",
+     "url": "https://www.newspim.com/news/view/20261208000876",
+     "summary": "하마구치 류스케 감독의 '열정'이 9일 국내 극장에서 처음 개봉한다. '드라이브 마이 카'와 '해피 아워'도 개봉 5주년을 맞아 23일 다시 걸린다. 세 편을 모두 본 관객에게 선착순 굿즈를 주는 이벤트와 관객과의 대화도 열린다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://img.newspim.com/news/2026/12/08/2612081500035600_608_tc.jpg"
+    },
+    {
+     "fixed": true,
+     "tag1": "드라마",
+     "tag2": "티저",
+     "source": "뉴스핌",
+     "time": "12.09 08:25",
+     "title": "차승원·김도훈, 극과 극 능력치 공개…'은퇴요원+관리팀' 환장 케미 예고",
+     "url": "https://www.newspim.com/news/view/20261209000085",
+     "summary": "tvN 새 월화드라마 '은퇴요원+관리팀'이 캐릭터 포스터 2종을 공개했다. 차승원은 세차장을 운영하는 전직 국정원 블랙요원, 김도훈은 은퇴요원 관리팀으로 밀려난 에이스 요원을 맡는다. 2027년 1월 4일 저녁 8시 45분 첫 방송된다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://img.newspim.com/news/2026/12/09/2612090809550830_753_tc.jpg"
+    }
+   ]
+  }
+ ],
+ "_meta_line": "50주차 · 68회차 브리핑"
+}
