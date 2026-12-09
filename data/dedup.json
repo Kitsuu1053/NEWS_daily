@@ -1,68 +1,6 @@
 {
  "retention_days": 7,
  "days": {
-  "2026-12-03": [
-   {
-    "url": "https://www.fnnews.com/news/202612030632185578",
-    "title": "[뉴욕증시] 반도체 차익실현에 다우지수만 상승…엔비디아, 3% 하락"
-   },
-   {
-    "url": "https://www.segye.com/newsView/20261202516979",
-    "title": "다주택자 매물 사들여 임대로… 전월세 공급 늘린다"
-   },
-   {
-    "url": "https://www.g-enews.com/article/Finance/2026/12/202612020923438707bb91c46fcd_1",
-    "title": "11월 소비자물가 2.7%↑ 3개월 연속 둔화… 석유류·농축수산물 오름폭 축소"
-   },
-   {
-    "url": "https://www.newspim.com/news/view/20261203000060",
-    "title": "트럼프, 의회에 1조5000억달러 국방예산 승인 촉구…\"삭감 안 돼\""
-   },
-   {
-    "url": "https://www.newspim.com/news/view/20261203000058",
-    "title": "엔화 161엔대로 추락...日, 올해 세 번째 환율 개입 나서나"
-   },
-   {
-    "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008874390",
-    "title": "김정은·시진핑 이틀 연속 회동…북한 제1부총리는 러시아행"
-   },
-   {
-    "url": "https://www.news1.kr/diplomacy/defense-diplomacy/6373462",
-    "title": "軍 장성단 민주주의·헌법교육…헌법 부합 임무 수행 의견 공유"
-   },
-   {
-    "url": "https://www.hankyung.com/article/2026120258821",
-    "title": "미래대응기금 여야 '빅딜'…내년 예산안 825조 통과"
-   },
-   {
-    "url": "https://www.dailian.co.kr/news/view/1722687/%EB%B6%81%EC%A4%91-%EB%B0%80%EC%B0%A9-%EC%A7%81%ED%9B%84-%EA%B3%B5%EA%B4%80%EC%9E%A5-%EB%A7%88%EC%A3%BC%ED%95%9C-%E6%9D%8E%EC%B2%AB-2026",
-    "title": "북중 밀착 직후 공관장 마주한 李…첫 생중계서 드러난 외교 기조는"
-   },
-   {
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=218031",
-    "title": "앤트로픽, 애플워치용 '클로드' 출시...오픈AI보다 앞서"
-   },
-   {
-    "url": "https://www.etnews.com/20261202000269",
-    "title": "HBM 이은 '낸드 전쟁'…삼성 'zNAND-O' vs SK 'HBF' 격돌"
-   },
-   {
-    "url": "https://zdnet.co.kr/view/?no=20261202103852",
-    "title": "안랩 Dropper팀 종합우승...과기정통부 주최 AI해킹방어대회"
-   },
-   {
-    "url": "https://www.newspim.com/news/view/20261201000158",
-    "title": "제네시스, G80 12월 금융 혜택…할부 금리 3.7%로 인하"
-   },
-   {
-    "url": "https://www.g-enews.com/article/Global-Biz/2026/12/2026120307451078482bd56fbc3c_1",
-    "title": "중국 자동차, 내년 영국 신차 4대 중 1대 차지 전망... 유럽 완성차 업계 재편 가속"
-   },
-   {
-    "url": "https://linkareer.com/activity/367363",
-    "title": "[YBM] 수능 영어 부스터 AI영상 공모전"
-   }
-  ],
   "2026-12-04": [
    {
     "url": "https://view.asiae.co.kr/article/2026120316074641276",
@@ -433,6 +371,68 @@
    {
     "url": "https://www.newspim.com/news/view/20261209000085",
     "title": "차승원·김도훈, 극과 극 능력치 공개…'은퇴요원+관리팀' 환장 케미 예고"
+   }
+  ],
+  "2026-12-10": [
+   {
+    "url": "https://biz.heraldcorp.com/article/10964840",
+    "title": "금리 올린 연준에 출렁인 뉴욕증시…반도체株 반등에 낙폭 만회[투자360]"
+   },
+   {
+    "url": "https://www.etoday.co.kr/news/view/2658695",
+    "title": "중기부, 연말까지 디지털 온누리상품권 10% 할인"
+   },
+   {
+    "url": "https://www.newsis.com/view/NISX20261209_0003902646",
+    "title": "양자·우주·바이오 등 미래 먹거리 키운다…2035년 딥테크 유니콘 50개 목표"
+   },
+   {
+    "url": "https://www.news1.kr/world/usa-canada/6381847",
+    "title": "美하원, 임시예산안 통과…344대 74 초당적 가결"
+   },
+   {
+    "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01823686645677208",
+    "title": "일본, 美에 \"원전·광물 투자 요구 철회하라\"…'45일 시한' 정면 거부"
+   },
+   {
+    "url": "https://www.fnnews.com/news/202612092144141483",
+    "title": "러, 日 홋카이도 극초음속 미사일 배치에 반발…\"군국주의 부활, 상응 대응할 것\""
+   },
+   {
+    "url": "https://www.news1.kr/diplomacy/defense-diplomacy/6381651",
+    "title": "합참 \"北, 동해상으로 단거리탄도미사일 여러 발 발사\"(종합)"
+   },
+   {
+    "url": "https://www.pressian.com/pages/articles/2026120916484889283",
+    "title": "조희대 탄핵안, 발의 당일 본회의 보고…10일 표결 전망"
+   },
+   {
+    "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885524",
+    "title": "이 대통령 \"입으로 이상 말하며 사익 추구하는 사람들 가려야\""
+   },
+   {
+    "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721640",
+    "title": "AI 넘어 로봇까지…앤트로픽, 하드웨어 시장 진출 움직임 포착"
+   },
+   {
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147887",
+    "title": "SOOP, 해킹으로 개인정보 유출... SQL인젝션에 당했다"
+   },
+   {
+    "url": "https://www.newspim.com/news/view/20261209000860",
+    "title": "로봇 두뇌 된 기지국…통신 3사, 6G로 피지컬 AI 시대 연다"
+   },
+   {
+    "url": "https://gpkorea.com/news/articleView.html?idxno=149455",
+    "title": "제네시스에 포드·맥라렌까지…2027 WEC 하이퍼카 경쟁 뜨거워진다"
+   },
+   {
+    "url": "https://biz.heraldcorp.com/article/10963873",
+    "title": "현대차·기아 ‘신차’가 몰려온다"
+   },
+   {
+    "url": "https://www.sijung.co.kr/news/articleView.html?idxno=443329",
+    "title": "종로구의회, 홍보 캐릭터 공모전 개최..\"12월 29일까지..총상금 250만원\""
    }
   ]
  }
