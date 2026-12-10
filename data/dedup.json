@@ -1,68 +1,6 @@
 {
  "retention_days": 7,
  "days": {
-  "2026-12-04": [
-   {
-    "url": "https://view.asiae.co.kr/article/2026120316074641276",
-    "title": "코스피, 기관‧외국인 쌍끌이 매수에 3%대 상승…5510선 마감"
-   },
-   {
-    "url": "https://www.etoday.co.kr/news/view/2656504",
-    "title": "李대통령 \"생활비 낮추고 골목상권에 돈 돌게\"…과감한 내수 대책 주문"
-   },
-   {
-    "url": "https://www.etnews.com/20261203000143",
-    "title": "수출 1조달러 시대에도…코인으로 받은 수출대금 '신고할 길' 없다"
-   },
-   {
-    "url": "https://biz.heraldcorp.com/article/10958731",
-    "title": "“연준 의장과 통화했다” 트럼프, ‘버젓이 공개’하더니 밝힌 대화 내용이…[1일1트]"
-   },
-   {
-    "url": "https://www.fnnews.com/news/202612032148215965",
-    "title": "이번엔 온천 외교? 한일 정상, 내년 1월 日후쿠이 회담 추진"
-   },
-   {
-    "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008876838",
-    "title": "러-우, 연일 키이우 맹공 vs 드론 900대로 맞불…커지는 확전 우려"
-   },
-   {
-    "url": "https://newspim.com/news/view/20261203001053",
-    "title": "육·공군총장, 해병대사령관 같은 날 교체… 강신철 \"헌법·국민주권 지키는 국민의 군대\""
-   },
-   {
-    "url": "https://www.etoday.co.kr/news/view/2656667",
-    "title": "李대통령 “위기 이겨 낼 힘은 오로지 국민”…첫 국민주권의 날 기념식 참석"
-   },
-   {
-    "url": "https://www.nocutnews.co.kr/news/6616558",
-    "title": "계엄 2년, 입 닫은 장동혁 지도부…사과 없이 민생 행보로"
-   },
-   {
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=218078",
-    "title": "\"AI 안전 명분으로 개발 경쟁 가속\"...앤트로픽에 잇따르는 비판"
-   },
-   {
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147757",
-    "title": "레진엔터테인먼트 324만명 개인정보 유출... 고객 문의 내역도 털려"
-   },
-   {
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=218059",
-    "title": "구글, '제미나이 4 라이브' 공개...오픈AI 음성 모델 가격의 5분의 1"
-   },
-   {
-    "url": "https://www.soccernews.com/pochettino-man-utd-toxicity-needs-to-stop/409206",
-    "title": "포체티노 \"맨유의 유해한 분위기, 멈춰야 한다\""
-   },
-   {
-    "url": "https://www.allurekorea.com/2026/11/29/%ec%98%ac%ea%b2%a8%ec%9a%b8-%ec%97%b0%eb%a7%90-%ec%a0%84%ec%8b%9c-%eb%8d%b0%ec%9d%b4%ed%8a%b8%eb%8a%94-%eb%b0%94%eb%a1%9c-%ec%9d%b4%ea%b2%83/",
-    "title": "올겨울 연말 전시 데이트는 바로 이것"
-   },
-   {
-    "url": "https://m.dailian.co.kr/news/view/1721998/",
-    "title": "신작 시연부터 OST 공연까지…AGF서 K-서브컬처 팬덤 경쟁 예고"
-   }
-  ],
   "2026-12-05": [
    {
     "url": "https://www.khan.co.kr/article/202612050736001/",
@@ -433,6 +371,68 @@
    {
     "url": "https://www.sijung.co.kr/news/articleView.html?idxno=443329",
     "title": "종로구의회, 홍보 캐릭터 공모전 개최..\"12월 29일까지..총상금 250만원\""
+   }
+  ],
+  "2026-12-11": [
+   {
+    "url": "https://www.etoday.co.kr/news/view/2659478",
+    "title": "코스피, 3% 급등 출발했지만 상승폭 축소…외국인 매도에 5350선 마감"
+   },
+   {
+    "url": "https://www.khan.co.kr/article/202612101300001/",
+    "title": "“K-브랜드’ 위조상품·첨단기술 유출에 범정부 대응”···지식재산 분쟁대응 종합대책 마련"
+   },
+   {
+    "url": "https://www.fnnews.com/news/202612101055305940",
+    "title": "1~10월 나라살림 적자 14조로 줄어…국세 수입 연간 목표 이미 넘겨"
+   },
+   {
+    "url": "https://www.news1.kr/world/usa-canada/6383310",
+    "title": "트럼프 \"중국과 무역 휴전 연장\"…내주 시진핑과 회담"
+   },
+   {
+    "url": "https://www.g-enews.com/article/World/2026/12/20261211030151692820990b2dc5_1",
+    "title": "일본 정부, 긴급 시 핵반입 예외 명문화 추진…비핵 3원칙 후퇴 논란"
+   },
+   {
+    "url": "https://biz.heraldcorp.com/article/10966209",
+    "title": "이스라엘 아이젠코트 정부 출범…‘19년 집권’ 네타냐후 실각"
+   },
+   {
+    "url": "https://dailian.co.kr/news/view/1725943/%E5%8C%97-%EC%9D%B4%ED%8B%80%EC%A7%B8-%ED%83%84%EB%8F%84%EB%AF%B8%EC%82%AC%EC%9D%BC-%EB%8F%84%EB%B0%9C%ED%95%9C%EB%AF%B8-%EB%B6%81-%EB%B9%84-2026",
+    "title": "北, 이틀째 탄도미사일 도발…한미 \"북 비핵화 변함없는 공동 목표\"(종합)"
+   },
+   {
+    "url": "https://www.news1.kr/politics/assembly/6382834",
+    "title": "[대법원장 탄핵] 조희대 탄핵안 찬성 169표로 가결…헌정사상 처음(상보)"
+   },
+   {
+    "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886667",
+    "title": "이 대통령 \"10대 전략기술시설 보안점검…사이버공격 철통방어\""
+   },
+   {
+    "url": "https://www.mt.co.kr/tech/2026/12/11/2026121107462793221",
+    "title": "시키지 않아도 일한다…앤트로픽, 능동형 AI '클로드 듀엣' 출시"
+   },
+   {
+    "url": "https://view.asiae.co.kr/article/2026121011333525560",
+    "title": "초등교사 개인정보 45만건 털린 아이스크림미디어에 과징금 17억"
+   },
+   {
+    "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5093750",
+    "title": "공공기관, 국산 반도체 '퍼스트 펭귄' 된다…공공구매 활성화 추진"
+   },
+   {
+    "url": "https://mydaily.co.kr/page/view/2026121013294059025",
+    "title": "'맙소사' PL 디펜딩 챔피언이 굴욕의 역사 썼다…잉글랜드 구단 최초 유럽대항전 홈 경기 전반 4실점→레알 마드리드에 완패"
+   },
+   {
+    "url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2403921",
+    "title": "양평군립미술관, 한불 교류전 ‘내일의 뉴스’ 12월 11일 개막"
+   },
+   {
+    "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=494356",
+    "title": "[축제] 코믹월드 WINTER 2026"
    }
   ]
  }
