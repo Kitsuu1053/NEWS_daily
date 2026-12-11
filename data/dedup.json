@@ -1,68 +1,6 @@
 {
  "retention_days": 7,
  "days": {
-  "2026-12-05": [
-   {
-    "url": "https://www.khan.co.kr/article/202612050736001/",
-    "title": "뉴욕증시, 엔비디아·오픈AI 악재에 일제히 하락…나스닥 2.37%↓"
-   },
-   {
-    "url": "https://www.dailian.co.kr/news/view/1723399/%EC%88%98%EC%B6%9C-1%EC%A1%B0-%EB%8B%AC%EB%9F%AC-%EC%8B%9C%EB%8C%80-%EC%A0%9C%ED%92%88-%EB%84%98%EC%96%B4-%ED%95%A8%EA%BB%98-2026",
-    "title": "수출 1조 달러 시대, '제품 수출' 넘어 '함께 성장' 무역으로"
-   },
-   {
-    "url": "https://view.asiae.co.kr/article/2026120420584016925",
-    "title": "OECD, 올해 한국 성장률 전망치 3.8%·내년 3.1%로 상향…잠재성장률도 2%대 반등 전망"
-   },
-   {
-    "url": "https://www.etoday.co.kr/news/view/2657210",
-    "title": "트럼프 \"반도체 지배하는 자가 미래 지배\"…TSMC 美 공장 기공식서 연설"
-   },
-   {
-    "url": "https://www.segye.com/newsView/20261204512375",
-    "title": "일본 ‘고령자=65세’ 기준 상향 검토…한국은 정년·연금·노인 나이 제각각 [일본은 지금]"
-   },
-   {
-    "url": "https://www.fnnews.com/news/202612042142380800",
-    "title": "투스크 폴란드 총리, 7~9일 방중해 시진핑 면담…우크라 종전·미중러 회담 논의 주목"
-   },
-   {
-    "url": "https://www.khan.co.kr/article/202612040954001/",
-    "title": "김규하 합참의장 후보자 “북·중·러 안보 협력, 심각하게 보고 있어···중·러와 군사협의 중요”"
-   },
-   {
-    "url": "https://www.seoul.co.kr/news/politics/2026/12/04/20261204500232",
-    "title": "MB “지 분수도 모르고 대선 생각”…국힘에 단합 주문"
-   },
-   {
-    "url": "https://view.asiae.co.kr/article/2026120410450383037",
-    "title": "與 \"12월 임시국회 소집해 민생 입법 처리\""
-   },
-   {
-    "url": "https://www.aitimes.kr/news/articleView.html?idxno=43042",
-    "title": "클라우드 밖으로 나온 프런티어 AI…AWS·앤트로픽, 기업 자체 데이터센터에 ‘클로드’ 공급"
-   },
-   {
-    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209965",
-    "title": "심리상담 플랫폼 트로스트 해킹…정신과 진료 경험·상담사 메모·감정일기까지 유출"
-   },
-   {
-    "url": "https://www.ddaily.co.kr/page/view/2026120506252655423",
-    "title": "EU, 앤트로픽·오픈AI 조사 착수 전망…AI 에이전트 해킹 사고 겨냥"
-   },
-   {
-    "url": "https://www.news1.kr/it-science/game-review/6376345",
-    "title": "네이버웹툰, AGF 2026 참가…'투신전생기' 애니·게임 내년 공개"
-   },
-   {
-    "url": "https://www.slist.kr/news/articleView.html?idxno=785730",
-    "title": "류승룡·박해준 '정가네', 내년 1월 13일 개봉…앙숙 형제의 티저 공개"
-   },
-   {
-    "url": "https://www.wikitree.co.kr/articles/1179038",
-    "title": "시청률 15% 찍고 '시즌2'로 돌아온 한국 드라마, 10년 만에 드디어 뜬다"
-   }
-  ],
   "2026-12-06": [
    {
     "url": "https://hankyung.com/article/2026120512526",
@@ -433,6 +371,68 @@
    {
     "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=494356",
     "title": "[축제] 코믹월드 WINTER 2026"
+   }
+  ],
+  "2026-12-12": [
+   {
+    "url": "https://www.hankyung.com/article/2026121255377",
+    "title": "기술주 반발 매수 속 혼조 마감…나스닥 1.1%↑ [뉴욕증시 브리핑]"
+   },
+   {
+    "url": "https://www.etoday.co.kr/news/view/2659732",
+    "title": "현대차, 협력사 미래차 전환에 8.5조 투입⋯정부, 정책금융·R&D 뒷받침"
+   },
+   {
+    "url": "https://www.etoday.co.kr/news/view/2659758",
+    "title": "12월 초순 수출 377억달러 역대 최대⋯반도체 243% 급증[상보]"
+   },
+   {
+    "url": "https://www.newspim.com/news/view/20261212000017",
+    "title": "美상원, 셧다운 방지 임시예산안 처리에 제동…서머타임 법안 변수"
+   },
+   {
+    "url": "https://www.fnnews.com/news/202612112359588389",
+    "title": "日, 향후 5년 방위비 545조원 책정…종전보다 54% 증액·안보지출 GDP 3%로"
+   },
+   {
+    "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889556",
+    "title": "트럼프 \"푸틴, 연말연초 두 차례 휴전 동의\"…크렘린 \"푸틴 제안\""
+   },
+   {
+    "url": "https://www.fnnews.com/news/202612111052107872",
+    "title": "KF-21에 국산 '전술 신경망' 심는다, 방추위 JTDLS 개발 연장·함대지유도탄 추가 양산 의결"
+   },
+   {
+    "url": "https://www.khan.co.kr/article/202612111537011",
+    "title": "[속보] 천대엽 대법원장 권한대행, 긴급 대법관 회의…“참담한 심정”"
+   },
+   {
+    "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008888675",
+    "title": "국민의힘, 강금실 인사청문회서 안보관·전문성 공세…민주당은 방어"
+   },
+   {
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218363",
+    "title": "오픈AI, 'GPT-6.3 아스트라' 출시...알트먼 \"우리가 돌아왔다\""
+   },
+   {
+    "url": "https://view.asiae.co.kr/article/2026121115512213425",
+    "title": "과기정통부, 알뜰폰 해킹 긴급 점검"
+   },
+   {
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218324",
+    "title": "\"텍스트·이미지·음성 하나로\"...카카오, 1.3B 초경량 옴니모달 모델 공개"
+   },
+   {
+    "url": "https://animeanime.jp/article/2026/12/11/105552.html",
+    "title": "「전생 마녀는 멸망을 고한다」 TV 애니화! 27년 방송, 은둔형 마녀가 운명을 끌어당기는 이세계 판타지"
+   },
+   {
+    "url": "https://www.thebigdata.co.kr/view.php?ud=20261207094155738137600e7ec7_23",
+    "title": "내가 사라질수록 그녀는 더 완벽해진다...2027년 1월 6일 개봉 확정! '젠플루언서', 섬뜩한 메인 예고편 공개"
+   },
+   {
+    "url": "https://www.etoday.co.kr/news/view/2659826",
+    "title": "SBS 새 드라마 '각성' 오프닝 티저 공개⋯내년 1월 첫선"
    }
   ]
  }
