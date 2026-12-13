@@ -1,0 +1,359 @@
+{
+ "date": "2026-12-14",
+ "weather": {
+  "min": 4,
+  "max": 8,
+  "am_text": "흐림",
+  "am_icon": "cloud",
+  "pm_text": "흐림, 오후 강한 바람",
+  "pm_icon": "cloud",
+  "humidity": null,
+  "rain": "없음",
+  "pm10": "좋음",
+  "pm25": "보통",
+  "ext": {
+   "pop_am": null,
+   "pop_pm": null,
+   "feels": null,
+   "wind": null,
+   "uv": null,
+   "vs_yday": null
+  }
+ },
+ "markets": [
+  {
+   "name": "코스피",
+   "value": "5,064.32",
+   "pct": -5.36,
+   "closes": [
+    5221.17,
+    5284.58,
+    5348.86,
+    5518.27,
+    5241.55,
+    5223.94,
+    5328.41,
+    5260.88,
+    5351.09,
+    5064.32
+   ],
+   "dates": [
+    "11.30",
+    "12.01",
+    "12.02",
+    "12.03",
+    "12.04",
+    "12.07",
+    "12.08",
+    "12.09",
+    "12.10",
+    "12.11"
+   ],
+   "ext": {
+    "flow": {
+     "외국인": -26918,
+     "기관": -5392,
+     "개인": 23549
+    }
+   }
+  },
+  {
+   "name": "나스닥(11일)",
+   "value": "23,587.96",
+   "pct": 1.09,
+   "closes": [
+    24479.2,
+    24800.05,
+    24689.01,
+    24773.02,
+    24186.78,
+    23826.04,
+    24026.11,
+    24063.38,
+    23334.34,
+    23587.96
+   ],
+   "dates": [
+    "11.30",
+    "12.01",
+    "12.02",
+    "12.03",
+    "12.04",
+    "12.07",
+    "12.08",
+    "12.09",
+    "12.10",
+    "12.11"
+   ],
+   "ext": null
+  },
+  {
+   "name": "원/달러",
+   "value": "1,327.7",
+   "pct": 0.49,
+   "closes": [
+    1324.8,
+    1326.1,
+    1326.2,
+    1321.3,
+    1322.7,
+    1314.4,
+    1320.2,
+    1319.9,
+    1321.2,
+    1327.7
+   ],
+   "dates": [
+    "11.30",
+    "12.01",
+    "12.02",
+    "12.03",
+    "12.04",
+    "12.07",
+    "12.08",
+    "12.09",
+    "12.10",
+    "12.11"
+   ],
+   "ext": null
+  }
+ ],
+ "sectors": [
+  {
+   "id": "econ",
+   "articles": [
+    {
+     "fixed": true,
+     "tag1": "증시",
+     "tag2": "코스피",
+     "source": "이투데이",
+     "time": "12.14 06:00",
+     "title": "[주간수급리포트] 외인·기관, SK하이닉스만 4조 팔았다⋯개미도 ‘팔자’",
+     "url": "https://www.etoday.co.kr/news/view/2659982",
+     "summary": "지난주(7~11일) 외국인은 코스피에서 약 5조7천억원을 순매도하며 5거래일 연속 매도세를 이어갔다. 외국인과 기관은 SK하이닉스만 약 4조원어치 팔았고, 개인은 코스피 전체로는 순매수했지만 SK하이닉스는 함께 순매도했다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://img.etoday.co.kr/pto_db/2026/12/20261213011900_2432515_1117_384.png"
+    },
+    {
+     "fixed": true,
+     "tag1": "정책",
+     "tag2": "금융",
+     "source": "뉴스핌",
+     "time": "12.13 13:25",
+     "title": "정부, 야간 외환 인센티브·종가 감시 완화 추진…원화계좌 없는 투자 차원",
+     "url": "https://www.newspim.com/news/view/20261213000056",
+     "summary": "재정경제부가 글로벌 투자자 협의체에서 야간 외환거래 참여기관 인센티브와 종가 단일가 매매 감시 기준 완화를 검토하겠다고 밝혔다. 원화 현금계좌 없이 국내 주식에 투자하는 방식도 점검한다. 내년 1월 원화국제결제망 정식 가동을 앞둔 조치다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://img.newspim.com/news/2026/05/17/2605171248120440_886_tc.jpg"
+    },
+    {
+     "fixed": false,
+     "tag1": "기업",
+     "tag2": "투자",
+     "source": "파이낸셜뉴스",
+     "time": "12.13 15:30",
+     "title": "500대 기업 67%, 내년 투자계획 못 세웠다",
+     "url": "https://www.fnnews.com/news/202612131515349204",
+     "summary": "한국경제인협회 조사에서 매출 상위 500대 기업 중 응답한 120곳의 66.7%가 내년 투자계획을 아직 세우지 못했다고 답했다. 2021년 조사 시작 이후 최고치다. 가장 큰 이유로는 내년 경기 전망의 불확실성이 꼽혔다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://image.fnnews.com/resource/media/image/2026/12/13/202612131101578597_e.jpg"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "articles": [
+    {
+     "fixed": true,
+     "tag1": "미국",
+     "tag2": "G20",
+     "source": "아시아투데이",
+     "time": "12.14 06:55",
+     "title": "트럼프, G20서 이재명 만남 예고·시진핑과 15일 만찬…푸틴 화상 참석",
+     "url": "https://asiatoday.co.kr/kn/view.php?key=20261214010005201",
+     "summary": "G20 정상회의가 14~15일(현지시간) 미국 마이애미에서 열린다. 트럼프 대통령은 이재명 대통령과 만나겠다고 밝혔고, 13일 도착한 시진핑 주석과는 15일 만찬에서 내년 1월 만료되는 무역휴전 연장을 논의한다. 푸틴 대통령은 화상으로 참석한다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://img.asiatoday.co.kr/file/2026y/12m/14d/2026121401000980900052011.jpg"
+    },
+    {
+     "fixed": true,
+     "tag1": "일본",
+     "tag2": "전기차",
+     "source": "파이낸셜뉴스",
+     "time": "12.13 15:51",
+     "title": "日, 전기차 보조금 내달 부활..최대 지원액은 40% 축소",
+     "url": "https://www.fnnews.com/news/202612131543483848",
+     "summary": "일본 정부가 예산 조기 소진으로 중단했던 전기차 구매 보조금을 내년 1월 등록분부터 다시 지급하는 방안을 조율 중이다. 상한은 130만엔에서 78만엔으로 약 40% 낮아질 전망이며, 신청은 4월부터 받아 소급 지급할 방침이다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://image.fnnews.com/resource/media/image/2026/12/13/202612131550192161_e.png"
+    },
+    {
+     "fixed": true,
+     "tag1": "이스라엘",
+     "tag2": "이란",
+     "source": "경향신문",
+     "time": "12.14 07:17",
+     "title": "아이젠코트·트럼프 다음 주 첫 회동···이란 전쟁 재개 여부 결정되나",
+     "url": "https://www.khan.co.kr/article/202612140717001/",
+     "summary": "트럼프 미국 대통령이 다음 주 아이젠코트 이스라엘 신임 총리와 첫 회동을 한다고 악시오스가 13일 보도했다. 장소는 마러라고가 유력하며 이란 공습 재개 여부가 핵심 의제로 꼽힌다. 아이젠코트는 10일 취임해 네타냐후 장기 집권을 끝냈다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://img.khan.co.kr/news/2026/12/14/rcv.YNA.20261211.PAF20261211150501009_P1.jpg"
+    }
+   ]
+  },
+  {
+   "id": "politics",
+   "articles": [
+    {
+     "fixed": true,
+     "tag1": "국방",
+     "tag2": "북한",
+     "source": "세계일보",
+     "time": "12.13 11:51",
+     "title": "김정은, 中 국빈방문 후 연이틀 경제행보… 식료설비공장서 “국산화비중 늘려야”",
+     "url": "https://www.segye.com/newsView/20261213504592",
+     "summary": "김정은 국무위원장이 12일 식료설비종합공장을 현지지도했다고 조선중앙통신이 13일 보도했다. 중국 국빈방문 뒤 이틀 연속 경제 현장 행보로, 설비 국산화 비중 확대와 생산 역량 증대를 주문했으며 김여정 당 총무부장이 수행했다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://www.segye.com/content/image/2026/12/13/20261213504644.jpg"
+    },
+    {
+     "fixed": false,
+     "tag1": "국회",
+     "tag2": "인사청문",
+     "source": "뉴스핌",
+     "time": "12.14 08:04",
+     "title": "홍익표 통일부 장관 후보자 오늘 인사청문회…대북정책·논문 쟁점 주목",
+     "url": "https://www.newspim.com/news/view/20261214000036",
+     "summary": "홍익표 통일부 장관 후보자 인사청문회가 14일 10시 국회 외교통일위원회에서 열린다. 9·19 군사합의 복원 등 대북정책과 박사논문 표절, 재산신고 누락 의혹이 쟁점이며, 장관급 후보자 5명 중 마지막 청문회다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://img.newspim.com/news/2026/12/14/261214073551646_t1.jpg"
+    },
+    {
+     "fixed": false,
+     "tag1": "국회",
+     "tag2": "입법",
+     "source": "서플(머니투데이)",
+     "time": "12.14 04:20",
+     "title": "여야, 曺탄핵·韓청문 극한 대치… 연말 일몰법안 줄줄이 비상",
+     "url": "https://supple.kr/news/cmxm8aczjshc2vrxhmxd1uhmz",
+     "summary": "여야 대치로 국회 일정이 멈추면서 연말 효력이 끝나는 법안 처리가 불투명해졌다. 25일 만료되는 기업구조조정촉진법을 비롯해 청년고용촉진법·예금자보호법 개정안 등이 대기 중이며, 22일과 29일 본회의가 예정돼 있다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://images.supple.kr/?url=https%3A%2F%2Fthumb.mt.co.kr%2F06%2F2026%2F12%2F2026121319424068364_1.jpg"
+    }
+   ]
+  },
+  {
+   "id": "it",
+   "articles": [
+    {
+     "fixed": true,
+     "tag1": "AI",
+     "tag2": "앤트로픽",
+     "source": "이데일리",
+     "time": "12.14 06:33",
+     "title": "AI가 직접 약 만든다…앤스로픽 2028년 임상 목표, 韓도 실험 성과",
+     "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01210326645678520",
+     "summary": "앤트로픽이 생물학·의생명과학 연구를 최우선 과제로 내세우며 신약 개발에 나섰다. 인수한 치료제 개발사와 클로드를 활용해 동물실험에서 유망한 결과를 얻었고 이르면 2028년 말 임상시험 착수를 목표로 하지만, 사람 대상 효과는 아직 입증되지 않았다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26121400076.jpg"
+    },
+    {
+     "fixed": true,
+     "tag1": "IT",
+     "tag2": "반도체·기기",
+     "source": "지디넷코리아",
+     "time": "12.13 22:49",
+     "title": "삼성전자, 16일부터 글로벌 전략회의",
+     "url": "https://zdnet.co.kr/view/?no=20261213223059",
+     "summary": "삼성전자가 16~18일 DX부문, 23일 DS부문 글로벌 전략회의를 열고 내년 사업 전략을 논의한다. 스마트폰 출하 목표 조정과 TV 라인업 확대, HBM4·파운드리 경쟁력, 미국 장비 수출 규제와 관세 대응 등이 주요 의제로 꼽힌다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://image.zdnet.co.kr/2026/11/24/b632feb09ddeed8574a3cee24cace5cf.jpg"
+    },
+    {
+     "fixed": false,
+     "tag1": "AI",
+     "tag2": "국산 AI",
+     "source": "지디넷코리아",
+     "time": "12.13 15:47",
+     "title": "[ZD브리핑] 전국민이 함께 쓰는 '모두의 AI' 15일 나온다",
+     "url": "https://zdnet.co.kr/view/?no=20261213154751",
+     "summary": "국민 누구나 국산 AI 서비스를 쓸 수 있게 하는 정부 지원 사업 '모두의 AI'가 15일 이용을 시작한다. 3개 컨소시엄 중심으로 국내 기업이 참여하며, 14일 출시 행사에서 SK텔레콤·카카오·KT가 각사 서비스를 소개하고 체험 부스를 운영한다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://image.zdnet.co.kr/2026/12/11/c9eba5f4e4cedb1b06b74af57b197e1d.jpg"
+    }
+   ]
+  },
+  {
+   "id": "culture",
+   "articles": [
+    {
+     "fixed": true,
+     "tag1": "자동차",
+     "tag2": "제네시스",
+     "source": "한국경제",
+     "time": "12.13 10:30",
+     "title": "제네시스가 작정하고 바꾼 車 뭐길래…5년 만의 '파격 변신' [최수진의 모빌리티톡]",
+     "url": "https://www.hankyung.com/article/202612115034g",
+     "summary": "제네시스가 5년 만에 부분변경한 G90 디자인을 공개해 크레스트 그릴을 없애고 윙 페이스 헤드램프를 달았다. 올해 1~11월 국내 판매는 7만5792대로 BMW와 격차가 5893대까지 좁혀졌고, 11월 판매는 전년보다 38% 줄었다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://img.hankyung.com/photo/202612/01.46699269.1.jpg"
+    },
+    {
+     "fixed": false,
+     "tag1": "자동차",
+     "tag2": "규제",
+     "source": "서울경제",
+     "time": "12.13 15:41",
+     "title": "美 “중국산 부품 출처 세탁” 지적에…車업계 원산지 규제 강화 촉각",
+     "url": "https://m.sedaily.com/article/20126026",
+     "summary": "미국 무역대표부 대표가 FT 기고에서 중국산 투입재가 한국 등을 거쳐 '세탁'된다고 지적하자 자동차 업계가 원산지 규제 강화 가능성을 주시하고 있다. 지난해 국내 자동차 부품 수입의 47.2%가 중국산이었고, 자동차 수출의 41.9%가 미국행이었다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://wimg.sedaily.com/news/cms/2026/12/13/news-p.v1.20261213.15b0d7fc18eb498192071f08c3afe113_P1.png"
+    },
+    {
+     "fixed": true,
+     "tag1": "공모전",
+     "tag2": "캐릭터",
+     "source": "링커리어",
+     "time": "11.27",
+     "title": "신용보증재단중앙회 캐릭터공모전",
+     "url": "https://linkareer.com/activity/367598",
+     "summary": "신용보증재단중앙회가 캐릭터 공모전을 진행한다. 대한민국 국민 누구나 개인·팀으로 1인(팀)당 최대 3작품까지 낼 수 있고, 접수는 12월 14일 마감이다. 대상 200만원·최우수상 100만원 등 4팀에 총 400만원을 준다.",
+     "age": null,
+     "orig": null,
+     "deadline": "12.14",
+     "thumb": "https://api.linkareer.com/attachments/999537"
+    }
+   ]
+  }
+ ],
+ "_meta_line": "51주차 · 73회차 브리핑"
+}

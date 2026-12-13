@@ -1,68 +1,6 @@
 {
  "retention_days": 7,
  "days": {
-  "2026-12-07": [
-   {
-    "url": "https://view.asiae.co.kr/article/2026120704261107428",
-    "title": "트럼프, 12월 FOMC 앞두고 \"대폭 금리 인하해야\""
-   },
-   {
-    "url": "https://view.asiae.co.kr/article/2026120708273086601",
-    "title": "정부, 내년 1월 해외인증지원센터 신설…AI 맞춤형 컨설팅 도입"
-   },
-   {
-    "url": "https://www.newspim.com/news/view/20261206000144",
-    "title": "무협 \"내년 수출 1조4000억달러 전망\"…반도체가 절반 견인"
-   },
-   {
-    "url": "https://www.g-enews.com/article/World/2026/12/2026120621211958739a1f309431_1",
-    "title": "美, 이란 해상봉쇄에 월 10억달러 투입…민주당, 전쟁예산 차단 추진"
-   },
-   {
-    "url": "https://www.segye.com/newsView/20261206508930",
-    "title": "이제 일본 입국시 거부 당할 수 있다…입국카드에 ‘법령 지킬 의사’ 물어 [일본은 지금]"
-   },
-   {
-    "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008880142",
-    "title": "이스라엘 새 정부 선언…네타냐후 실각 초읽기"
-   },
-   {
-    "url": "https://m.sedaily.com/article/20123347",
-    "title": "한때 잘 나갔는데 어쩌다…\"100조 날아갔다\" K 방산에 무슨 일이"
-   },
-   {
-    "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003291829&PAGE_CD=N0002&CMPT_CD=M0112",
-    "title": "'용산 대통령실 시대' 진짜 끝... 이 대통령 부부, 이사했다"
-   },
-   {
-    "url": "https://www.dailian.co.kr/news/view/1723664/%EC%A0%95%EC%B2%AD%EB%9E%98-%EC%B5%9C%EA%B7%BC-%EB%AF%BC%EC%A3%BC%EB%8B%B9-%EB%AC%B4%EC%B1%85%EC%9E%84%EB%AC%B4%EB%8A%A5%EB%AC%B4%EA%B8%B0%EB%A0%A5%EC%A0%95-2026",
-    "title": "정청래 \"최근 민주당, 무책임·무능·무기력…정체성 바로 세우겠다\""
-   },
-   {
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=218152",
-    "title": "앤트로픽, '페이블 5.2' 능가하는 미공개 모델 2개 공식 확인"
-   },
-   {
-    "url": "https://www.ddaily.co.kr/page/view/2026120707515329966",
-    "title": "NHN클라우드 광주리전 해킹…엔비디아 GPU 드라이버 취약점 악용"
-   },
-   {
-    "url": "https://www.fnnews.com/news/202612061821037037",
-    "title": "공소청 직원전용 복지포털 뚫렸다... 전현직 1만3927명 개인정보 유출"
-   },
-   {
-    "url": "https://www.g-enews.com/article/Economy/2026/12/2026120521012497209a1f309431_1",
-    "title": "美 전기차 가격 인하 1위 아이오닉5…제네시스·기아도 상위권"
-   },
-   {
-    "url": "https://www.g-enews.com/article/Economy/2026/12/2026120705181749912bd56fbc3c_1",
-    "title": "포드, 중국 전기차 공세·고비용 못 버티고 2028년 독일 쾰른 공장 문 닫는다"
-   },
-   {
-    "url": "https://www.segye.com/newsView/20261206504843",
-    "title": "롯데, 한·일 대학생 디자인 공모전 첫 개최…19개 팀 시상"
-   }
-  ],
   "2026-12-08": [
    {
     "url": "https://www.newspim.com/news/view/20261208000027",
@@ -433,6 +371,68 @@
    {
     "url": "https://www.inside-games.jp/article/2026/12/10/192425.html",
     "title": "『블루아카』 신작 이치방쿠지 전체 라인업 공개! 아루·사오리·히나 등 5명이 '드레스 의상'으로 피규어화"
+   }
+  ],
+  "2026-12-14": [
+   {
+    "url": "https://www.etoday.co.kr/news/view/2659982",
+    "title": "[주간수급리포트] 외인·기관, SK하이닉스만 4조 팔았다⋯개미도 ‘팔자’"
+   },
+   {
+    "url": "https://www.newspim.com/news/view/20261213000056",
+    "title": "정부, 야간 외환 인센티브·종가 감시 완화 추진…원화계좌 없는 투자 차원"
+   },
+   {
+    "url": "https://www.fnnews.com/news/202612131515349204",
+    "title": "500대 기업 67%, 내년 투자계획 못 세웠다"
+   },
+   {
+    "url": "https://asiatoday.co.kr/kn/view.php?key=20261214010005201",
+    "title": "트럼프, G20서 이재명 만남 예고·시진핑과 15일 만찬…푸틴 화상 참석"
+   },
+   {
+    "url": "https://www.fnnews.com/news/202612131543483848",
+    "title": "日, 전기차 보조금 내달 부활..최대 지원액은 40% 축소"
+   },
+   {
+    "url": "https://www.khan.co.kr/article/202612140717001/",
+    "title": "아이젠코트·트럼프 다음 주 첫 회동···이란 전쟁 재개 여부 결정되나"
+   },
+   {
+    "url": "https://www.segye.com/newsView/20261213504592",
+    "title": "김정은, 中 국빈방문 후 연이틀 경제행보… 식료설비공장서 “국산화비중 늘려야”"
+   },
+   {
+    "url": "https://www.newspim.com/news/view/20261214000036",
+    "title": "홍익표 통일부 장관 후보자 오늘 인사청문회…대북정책·논문 쟁점 주목"
+   },
+   {
+    "url": "https://supple.kr/news/cmxm8aczjshc2vrxhmxd1uhmz",
+    "title": "여야, 曺탄핵·韓청문 극한 대치… 연말 일몰법안 줄줄이 비상"
+   },
+   {
+    "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01210326645678520",
+    "title": "AI가 직접 약 만든다…앤스로픽 2028년 임상 목표, 韓도 실험 성과"
+   },
+   {
+    "url": "https://zdnet.co.kr/view/?no=20261213223059",
+    "title": "삼성전자, 16일부터 글로벌 전략회의"
+   },
+   {
+    "url": "https://zdnet.co.kr/view/?no=20261213154751",
+    "title": "[ZD브리핑] 전국민이 함께 쓰는 '모두의 AI' 15일 나온다"
+   },
+   {
+    "url": "https://www.hankyung.com/article/202612115034g",
+    "title": "제네시스가 작정하고 바꾼 車 뭐길래…5년 만의 '파격 변신' [최수진의 모빌리티톡]"
+   },
+   {
+    "url": "https://m.sedaily.com/article/20126026",
+    "title": "美 “중국산 부품 출처 세탁” 지적에…車업계 원산지 규제 강화 촉각"
+   },
+   {
+    "url": "https://linkareer.com/activity/367598",
+    "title": "신용보증재단중앙회 캐릭터공모전"
    }
   ]
  }
