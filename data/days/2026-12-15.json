@@ -1,0 +1,355 @@
+{
+ "date": "2026-12-15",
+ "weather": {
+  "min": 2,
+  "max": 7,
+  "am_text": "흐림",
+  "am_icon": "cloud",
+  "pm_text": "흐림",
+  "pm_icon": "cloud",
+  "humidity": null,
+  "rain": "없음",
+  "pm10": null,
+  "pm25": null,
+  "ext": {
+   "pop_am": 30,
+   "pop_pm": 30,
+   "feels": null,
+   "wind": null,
+   "uv": null,
+   "vs_yday": null
+  }
+ },
+ "markets": [
+  {
+   "name": "코스피",
+   "value": "5,131.24",
+   "pct": 1.32,
+   "closes": [
+    5284.58,
+    5348.86,
+    5518.27,
+    5241.55,
+    5223.94,
+    5328.41,
+    5260.88,
+    5351.09,
+    5064.32,
+    5131.24
+   ],
+   "dates": [
+    "12.01",
+    "12.02",
+    "12.03",
+    "12.04",
+    "12.07",
+    "12.08",
+    "12.09",
+    "12.10",
+    "12.11",
+    "12.14"
+   ],
+   "ext": {
+    "high": "5,192.72"
+   }
+  },
+  {
+   "name": "나스닥",
+   "value": "23,308.75",
+   "pct": -1.18,
+   "closes": [
+    24800.05,
+    24689.01,
+    24773.02,
+    24186.78,
+    23826.04,
+    24026.11,
+    24063.38,
+    23334.34,
+    23587.96,
+    23308.75
+   ],
+   "dates": [
+    "12.01",
+    "12.02",
+    "12.03",
+    "12.04",
+    "12.07",
+    "12.08",
+    "12.09",
+    "12.10",
+    "12.11",
+    "12.14"
+   ],
+   "ext": null
+  },
+  {
+   "name": "원/달러",
+   "value": "1,322.3",
+   "pct": -0.41,
+   "closes": [
+    1326.1,
+    1326.2,
+    1321.3,
+    1322.7,
+    1314.4,
+    1320.2,
+    1319.9,
+    1321.2,
+    1327.7,
+    1322.3
+   ],
+   "dates": [
+    "12.01",
+    "12.02",
+    "12.03",
+    "12.04",
+    "12.07",
+    "12.08",
+    "12.09",
+    "12.10",
+    "12.11",
+    "12.14"
+   ],
+   "ext": null
+  }
+ ],
+ "sectors": [
+  {
+   "id": "econ",
+   "articles": [
+    {
+     "fixed": true,
+     "tag1": "증시",
+     "tag2": "뉴욕증시",
+     "source": "이투데이",
+     "time": "12.15 06:43",
+     "title": "뉴욕증시, 기술주ㆍ금융주 동반 부진에 하락⋯나스닥 1.18%↓ [종합]",
+     "url": "https://www.etoday.co.kr/news/view/2660762",
+     "summary": "14일(현지시간) 뉴욕증시 3대 지수가 모두 1% 넘게 내렸다. 다우는 1.01%, 나스닥은 1.18% 떨어졌다. 엔비디아·메타 등 기술주와 대형 은행주가 약세였고, 연준의 내년 추가 금리 인상 예고도 부담으로 작용했다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://img.etoday.co.kr/pto_db/2026/12/20261215064219_2433396_1200_800.jpg"
+    },
+    {
+     "fixed": true,
+     "tag1": "정책",
+     "tag2": "산업",
+     "source": "파이낸셜뉴스",
+     "time": "12.14 13:55",
+     "title": "반도체클러스터 지정 절차 돌입…내년 1월 27일까지 신청 접수",
+     "url": "https://www.fnnews.com/news/202612141354048405",
+     "summary": "산업통상부가 14일 반도체특별법에 따른 '반도체클러스터 지정계획'을 공고했다. 신청은 내년 1월 27일까지 받고, 17일 서울 한국기술센터에서 설명회를 연다. 기업·대학·연구기관이 모인 지역을 지정해 반도체 생태계 경쟁력을 높이려는 제도다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://image.fnnews.com/resource/media/image/2026/12/14/202612141101596717_e.jpg"
+    },
+    {
+     "fixed": false,
+     "tag1": "산업",
+     "tag2": "반도체",
+     "source": "아시아투데이",
+     "time": "12.15 07:36",
+     "title": "SK하이닉스, 일본 미야기현에 반도체 후공정 공장 추진…한국 기업 첫 일본 생산기지",
+     "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261215010005752",
+     "summary": "SK하이닉스가 일본 미야기현에 반도체 조립·검사를 맡는 후공정 공장을 세울 방침이라고 닛케이가 15일 보도했다. 한국 기업의 첫 일본 생산기지로, 2027년 중 계획 발표를 목표로 양국 정부와 협의 중이며 착공 시기는 미정이다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://img.asiatoday.co.kr/file/2026y/12m/15d/2026121501001080300057521.jpg"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "articles": [
+    {
+     "fixed": true,
+     "tag1": "미국",
+     "tag2": "무역",
+     "source": "SBS Biz(서플)",
+     "time": "12.15 08:30",
+     "title": "美-인도, G20서 무역헙정 체결…트럼프 \"5천억달러 가치\"",
+     "url": "https://supple.kr/news/cmxnwnvya5yp1vrxhk7jrx5hu",
+     "summary": "미국과 인도가 14일(현지시간) 마이애미 G20 정상회의를 계기로 무역협정에 서명했다. 미 무역대표부 대표와 인도 상무장관이 서명했고, 트럼프 대통령은 보잉 항공기 등 구매 규모가 5천억 달러를 넘는다고 밝혔다. 협정문은 공개되지 않았다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://img.biz.sbs.co.kr/upload/2026/12/15/aXX1797290861114-850.jpg"
+    },
+    {
+     "fixed": true,
+     "tag1": "일본",
+     "tag2": "경기",
+     "source": "아시아경제",
+     "time": "12.14 14:32",
+     "title": "日 제조업계 대기업 체감경기 1991년 이후 최고…BOJ 금리 인상 힘 실리나",
+     "url": "https://view.asiae.co.kr/article/2026121414222254403",
+     "summary": "일본은행이 14일 발표한 12월 단칸에서 대기업 제조업 업황판단지수가 +27로 9월보다 3포인트 올랐다. 7분기 연속 개선으로 1991년 이후 최고 수준이다. 17~18일 금융정책결정회의를 앞두고 추가 금리 인상 관측이 커지고 있다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://cphoto.asiae.co.kr/listimglink/1/2026121414212245241_1797225682.jpg"
+    },
+    {
+     "fixed": true,
+     "tag1": "이란",
+     "tag2": "호르무즈",
+     "source": "글로벌이코노믹",
+     "time": "12.14 13:48",
+     "title": "호르무즈서 유조선 5척 기뢰 피격 주장…미군 \"단 한 척도 안 맞았다\" 즉각 일축",
+     "url": "https://www.g-enews.com/article/World/2026/12/202612141322422774fda4f5ab74_1",
+     "summary": "이란 혁명수비대가 호르무즈 해협에서 유조선 5척이 기뢰에 부딪혀 불이 났다고 발표했다. 미 중부사령부는 공인 항로를 지난 선박 중 피격 사례는 없다며 즉각 부인했다. 피해 선박 정보와 기뢰 부설 여부는 독립적으로 확인되지 않았다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=2026121413453102794fda4f5ab7410610144167.jpg"
+    }
+   ]
+  },
+  {
+   "id": "politics",
+   "articles": [
+    {
+     "fixed": true,
+     "tag1": "국방",
+     "tag2": "합참",
+     "source": "SBS 뉴스",
+     "time": "12.14 14:25",
+     "title": "합참의장 후보자 \"국방백서에 '북한 정권·군은 적' 유지돼야\"",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008891971",
+     "summary": "김규하 합참의장 후보자가 청문회 서면답변에서 국방백서의 '북한 정권과 군은 적' 표현을 유지해야 한다고 밝혔다. 한미 연합연습 방식은 변화가 필요하다고 했고, 대북 확성기는 실효성을 검토하겠다고 했다. 청문회는 17일 열린다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://img.sbs.co.kr/newimg/news/20261214/202249894_1280.jpg"
+    },
+    {
+     "fixed": false,
+     "tag1": "대통령실",
+     "tag2": "인사",
+     "source": "SBS 뉴스",
+     "time": "12.14 17:05",
+     "title": "이 대통령, 한준호 임명 재가…국민의힘 즉각 반발",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008892177",
+     "summary": "이재명 대통령이 G20 참석차 방문한 미국에서 한준호 행정안전부 장관 임명안을 재가했다. 행안위가 적격·부적격 의견을 함께 담은 청문보고서를 채택한 지 몇 시간 만으로, 강유정 문체부 장관도 함께 임명됐다. 국민의힘은 강하게 반발했다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://img.sbs.co.kr/newimg/news/20261214/202249952_1280.jpg"
+    },
+    {
+     "fixed": false,
+     "tag1": "정당",
+     "tag2": "민주당",
+     "source": "데일리안",
+     "time": "12.14 23:05",
+     "title": "당내 갈등 뇌관 된 曺탄핵·청해부대 파견…민주당 내부 '폭풍전야'",
+     "url": "https://www.dailian.co.kr/news/view/1727211/%EB%8B%B9%EB%82%B4-%EA%B0%88%EB%93%B1-%EB%87%8C%EA%B4%80-%EB%90%9C-%E6%9B%BA%ED%83%84%ED%95%B5%EC%B2%AD%ED%95%B4%EB%B6%80%EB%8C%80-%ED%8C%8C-2026",
+     "summary": "민주당 안에서 대법원장 탄핵 당론과 청해부대 파견 연장을 둘러싼 공개 반발이 이어지고 있다. 정청래 전 대표는 호르무즈 기뢰 처리 내용을 들어 파견안 재검토를 요구했고, 대통령과 김민석 대표는 이를 반박해 갈등이 지도부 간 대립으로 번지는 양상이다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://cdnimage.dailian.co.kr/news/202612/news_1797259020575_1727211_m_1.jpg"
+    }
+   ]
+  },
+  {
+   "id": "it",
+   "articles": [
+    {
+     "fixed": true,
+     "tag1": "AI",
+     "tag2": "앤트로픽",
+     "source": "지디넷코리아",
+     "time": "12.15 06:00",
+     "title": "앤트로픽, 국내 IT서비스 3사·메가존과 '클로드' 공급 확대",
+     "url": "https://zdnet.co.kr/view/?no=20261214174309",
+     "summary": "앤트로픽이 한국·일본에서 '클로드 파트너 네트워크' 리셀러 프로그램을 처음 시작했다. 국내에선 삼성SDS·LG CNS·SK AX·메가존클라우드가 참여해 클로드를 직접 판매하며, 기업은 한국어 계약과 원화 결제가 가능해진다. 참여 국가는 앞으로 늘릴 계획이다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://image.zdnet.co.kr/2026/06/17/24300c1c1c9d5ab42a0f2d536e54f322.png"
+    },
+    {
+     "fixed": true,
+     "tag1": "IT",
+     "tag2": "보안",
+     "source": "디지털데일리",
+     "time": "12.15 06:27",
+     "title": "미 NASA·에너지부 등 300곳 해킹…MS 웹서버 취약점 '네메시스' 악용",
+     "url": "https://www.ddaily.co.kr/page/view/2026121506270255285",
+     "summary": "마이크로소프트 웹서버 소프트웨어 IIS의 취약점 '네메시스'를 노린 공격으로 NASA·에너지부 등 미국 연방기관 80곳 이상이 침해됐다. MS는 8일 패치를 냈지만 공격이 빠르게 번졌고, 실제 피해 규모와 공격 주체는 아직 확인되지 않았다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://www.ddaily.co.kr/photos/2026/12/15/2026121506254171868_l.jpg"
+    },
+    {
+     "fixed": false,
+     "tag1": "AI",
+     "tag2": "구글",
+     "source": "파이낸셜뉴스",
+     "time": "12.15 08:19",
+     "title": "구글도 韓 'AI비서' 시장 참전…무료 에이전트 서비스 개시[글로벌AI브리핑]",
+     "url": "https://www.fnnews.com/news/202612150753593782",
+     "summary": "구글이 14일(현지시간) 제미나이 앱에 개인용 AI 에이전트를 공개하고 미국·캐나다·호주와 함께 한국을 첫 출시국에 포함했다. 18세 이상 개인 계정은 무료로, 메일·일정 정리 등을 대신하며 결제 대행·전화 예약은 한국에서 제공되지 않는다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://image.fnnews.com/resource/media/image/2026/12/15/202612150200446266_e.jpg"
+    }
+   ]
+  },
+  {
+   "id": "culture",
+   "articles": [
+    {
+     "fixed": true,
+     "tag1": "해외축구",
+     "tag2": "맨유",
+     "source": "머니투데이",
+     "time": "12.14 09:27",
+     "title": "'맨유 어쩌다 이 지경까지' 꼴찌 팀에도 졌다, 슈팅 25개 때리고도 1-2 패배... '英 현지도 맹비난' 골득실로 겨우 최하위 면했다",
+     "url": "https://www.mt.co.kr/sports/2026/12/14/2026121408572645569",
+     "summary": "맨유가 EPL 15라운드 크리스털 팰리스 원정에서 마테타에게 2골을 내주고 음뵈모의 만회골에 그쳐 1-2로 졌다. 슈팅 25개, 점유율 64%에도 패하며 2승5무8패(승점 11)로 19위에 머물렀고, 팰리스와 승점이 같아 골득실로 최하위를 면했다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://thumb.mt.co.kr/cdn-cgi/image/w=1200,h=1587,fit=cover,bg=white,f=auto,quality=high,sharpen=2,g=face/21/2026/12/2026121408572645569_1.jpg"
+    },
+    {
+     "fixed": true,
+     "tag1": "전시",
+     "tag2": "개막",
+     "source": "파이낸셜뉴스",
+     "time": "12.11 07:30",
+     "title": "다시 울린 전자악기, 음반에 담긴 한숨…'사운드는 언제나 살아있다' [fn 아트스냅]",
+     "url": "https://www.fnnews.com/news/202612110405087390",
+     "summary": "서울시립 북서울미술관이 폴란드 아담 미츠키에비츠 문화원과 함께 만든 국제교류전 '사운드는 언제나 살아있다'가 12월 10일 개막해 내년 3월 21일까지 열린다. 한국·폴란드·독일 등 19팀이 소리를 주제로 한 영상·설치·퍼포먼스 110여 점을 선보이며 관람은 무료다.",
+     "age": "4일 전",
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://image.fnnews.com/resource/media/image/2026/12/11/202612110407105084_e.jpg"
+    },
+    {
+     "fixed": true,
+     "tag1": "팝업",
+     "tag2": "개막",
+     "source": "파이낸셜뉴스",
+     "time": "12.09 16:44",
+     "title": "네이버웹툰, 굿즈 사업 확대…오프라인 매장서 1000종 판매",
+     "url": "https://www.fnnews.com/news/202612091641248432",
+     "summary": "네이버웹툰이 12월 10일부터 내년 1월 6일까지 용산 아이파크몰 리빙파크 3층에서 웹툰 속 교도소를 재현한 '포그랜드' 팝업을 연다. 점프수트·인형 등 굿즈 36종과 포토존을 갖췄고, 14일부터 현장 예약이 가능하다. 1~7월에는 같은 자리에서 굿즈 약 1000종을 파는 매장을 운영한다.",
+     "age": "6일 전",
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://image.fnnews.com/resource/media/image/2026/12/09/202612091643278419_e.jpg"
+    }
+   ]
+  }
+ ],
+ "_meta_line": "51주차 · 74회차 브리핑"
+}

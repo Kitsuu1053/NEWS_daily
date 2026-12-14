@@ -1,68 +1,6 @@
 {
  "retention_days": 7,
  "days": {
-  "2026-12-08": [
-   {
-    "url": "https://www.newspim.com/news/view/20261208000027",
-    "title": "뉴욕증시, 엔비디아·테슬라 동반 급락에 하락 마감…나스닥 1.5%↓"
-   },
-   {
-    "url": "https://www.dailian.co.kr/news/view/1723746/%EA%B8%B0%ED%9B%84%EB%B6%80-%EC%A7%80%EB%B0%A9%EA%B3%B5%EA%B8%B0%EC%97%85-%EC%9E%AC%EC%83%9D%EC%97%90%EB%84%88%EC%A7%80-%EB%B3%B4%EA%B8%89-%EB%AA%A9-2026",
-    "title": "기후부, 지방공기업에 재생에너지 보급 목표 부여 추진"
-   },
-   {
-    "url": "https://www.newspim.com/news/view/20261207000945",
-    "title": "삼성전자, 美 냉각업체 모덱서스 인수설에 \"확정된 사항 없어\""
-   },
-   {
-    "url": "https://www.hankyung.com/article/2026120853947",
-    "title": "트럼프 \"셧다운 땐 아시아·유럽 미군 이동\"…예산 협상 압박"
-   },
-   {
-    "url": "https://www.newspim.com/news/view/20261208000074",
-    "title": "日, 2027년도 방위비 10조엔 이상...5년간 63조엔 확대 검토"
-   },
-   {
-    "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881740",
-    "title": "중국 '차기 최고지도부 후보' 천지닝 낙마…상하이 당서기에 장궈칭"
-   },
-   {
-    "url": "https://fnnews.com/news/202612071627416278",
-    "title": "北 국경선 요새화·북핵·드론 위협 속…권대원 육군총장, 첫 행보로 접적 강안부대 점검"
-   },
-   {
-    "url": "https://www.fnnews.com/news/202612080118049237",
-    "title": "李대통령, 김민석·정청래와 약 6시간 만찬…\"당내 갈등 해소 역할\""
-   },
-   {
-    "url": "https://www.fnnews.com/news/202612062140022482",
-    "title": "내란 특수본 'YTN 민영화 부당 개입 의혹' 추경호 11시간 30분 첫 소환 조사"
-   },
-   {
-    "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881924",
-    "title": "앤트로픽 CEO \"중국 동참 없이 미국만 AI 개발 일시 중단해선 안돼\""
-   },
-   {
-    "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008880580",
-    "title": "전세계 사업장 '생산활동 긴급 중단'…LG엔솔, 사이버 공격에 '비상'"
-   },
-   {
-    "url": "https://www.fnnews.com/news/202612071620472532",
-    "title": "삼성전자 평택·온양, SK하이닉스 용인…반도체 메가투자 본궤도에 '실전 양산' 조직 정비"
-   },
-   {
-    "url": "https://sports.khan.co.kr/article/202612060629003/",
-    "title": "‘드디어 이겼다!’ 맨유, 12G 만에 무승 행진 마감···페르난데스 쐐기골, 코벤트리 시티에 3-1 승리"
-   },
-   {
-    "url": "https://fnnews.com/news/202612080429349248",
-    "title": "태풍 이름을 딴 전시…두산갤러리 '월트와 더그' 9일 개막"
-   },
-   {
-    "url": "https://www.inven.co.kr/webzine/news/?news=324280",
-    "title": "캡콤 첫 국내 팝업, 12월 28일 용산서 개최"
-   }
-  ],
   "2026-12-09": [
    {
     "url": "https://www.news1.kr/finance/market-exr/6380013",
@@ -433,6 +371,68 @@
    {
     "url": "https://linkareer.com/activity/367598",
     "title": "신용보증재단중앙회 캐릭터공모전"
+   }
+  ],
+  "2026-12-15": [
+   {
+    "url": "https://www.etoday.co.kr/news/view/2660762",
+    "title": "뉴욕증시, 기술주ㆍ금융주 동반 부진에 하락⋯나스닥 1.18%↓ [종합]"
+   },
+   {
+    "url": "https://www.fnnews.com/news/202612141354048405",
+    "title": "반도체클러스터 지정 절차 돌입…내년 1월 27일까지 신청 접수"
+   },
+   {
+    "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261215010005752",
+    "title": "SK하이닉스, 일본 미야기현에 반도체 후공정 공장 추진…한국 기업 첫 일본 생산기지"
+   },
+   {
+    "url": "https://supple.kr/news/cmxnwnvya5yp1vrxhk7jrx5hu",
+    "title": "美-인도, G20서 무역헙정 체결…트럼프 \"5천억달러 가치\""
+   },
+   {
+    "url": "https://view.asiae.co.kr/article/2026121414222254403",
+    "title": "日 제조업계 대기업 체감경기 1991년 이후 최고…BOJ 금리 인상 힘 실리나"
+   },
+   {
+    "url": "https://www.g-enews.com/article/World/2026/12/202612141322422774fda4f5ab74_1",
+    "title": "호르무즈서 유조선 5척 기뢰 피격 주장…미군 \"단 한 척도 안 맞았다\" 즉각 일축"
+   },
+   {
+    "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008891971",
+    "title": "합참의장 후보자 \"국방백서에 '북한 정권·군은 적' 유지돼야\""
+   },
+   {
+    "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008892177",
+    "title": "이 대통령, 한준호 임명 재가…국민의힘 즉각 반발"
+   },
+   {
+    "url": "https://www.dailian.co.kr/news/view/1727211/%EB%8B%B9%EB%82%B4-%EA%B0%88%EB%93%B1-%EB%87%8C%EA%B4%80-%EB%90%9C-%E6%9B%BA%ED%83%84%ED%95%B5%EC%B2%AD%ED%95%B4%EB%B6%80%EB%8C%80-%ED%8C%8C-2026",
+    "title": "당내 갈등 뇌관 된 曺탄핵·청해부대 파견…민주당 내부 '폭풍전야'"
+   },
+   {
+    "url": "https://zdnet.co.kr/view/?no=20261214174309",
+    "title": "앤트로픽, 국내 IT서비스 3사·메가존과 '클로드' 공급 확대"
+   },
+   {
+    "url": "https://www.ddaily.co.kr/page/view/2026121506270255285",
+    "title": "미 NASA·에너지부 등 300곳 해킹…MS 웹서버 취약점 '네메시스' 악용"
+   },
+   {
+    "url": "https://www.fnnews.com/news/202612150753593782",
+    "title": "구글도 韓 'AI비서' 시장 참전…무료 에이전트 서비스 개시[글로벌AI브리핑]"
+   },
+   {
+    "url": "https://www.mt.co.kr/sports/2026/12/14/2026121408572645569",
+    "title": "'맨유 어쩌다 이 지경까지' 꼴찌 팀에도 졌다, 슈팅 25개 때리고도 1-2 패배... '英 현지도 맹비난' 골득실로 겨우 최하위 면했다"
+   },
+   {
+    "url": "https://www.fnnews.com/news/202612110405087390",
+    "title": "다시 울린 전자악기, 음반에 담긴 한숨…'사운드는 언제나 살아있다' [fn 아트스냅]"
+   },
+   {
+    "url": "https://www.fnnews.com/news/202612091641248432",
+    "title": "네이버웹툰, 굿즈 사업 확대…오프라인 매장서 1000종 판매"
    }
   ]
  }
