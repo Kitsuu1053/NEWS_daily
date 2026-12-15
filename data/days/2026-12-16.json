@@ -1,0 +1,360 @@
+{
+ "date": "2026-12-16",
+ "weather": {
+  "min": 4,
+  "max": 6,
+  "am_text": "흐림",
+  "am_icon": "cloud",
+  "pm_text": "오후부터 비",
+  "pm_icon": "rain",
+  "humidity": null,
+  "rain": "5~20mm",
+  "pm10": null,
+  "pm25": null,
+  "ext": {
+   "pop_am": null,
+   "pop_pm": null,
+   "feels": null,
+   "wind": null,
+   "uv": null,
+   "vs_yday": null
+  }
+ },
+ "markets": [
+  {
+   "name": "코스피",
+   "value": "5,010.04",
+   "pct": -2.36,
+   "closes": [
+    5348.86,
+    5518.27,
+    5241.55,
+    5223.94,
+    5328.41,
+    5260.88,
+    5351.09,
+    5064.32,
+    5131.24,
+    5010.04
+   ],
+   "dates": [
+    "12.02",
+    "12.03",
+    "12.04",
+    "12.07",
+    "12.08",
+    "12.09",
+    "12.10",
+    "12.11",
+    "12.14",
+    "12.15"
+   ],
+   "ext": {
+    "low": "4,899.99",
+    "flow": {
+     "외국인": -28029,
+     "기관": 3015,
+     "개인": 16905
+    }
+   }
+  },
+  {
+   "name": "나스닥",
+   "value": "23,106.43",
+   "pct": -0.87,
+   "closes": [
+    24689.01,
+    24773.02,
+    24186.78,
+    23826.04,
+    24026.11,
+    24063.38,
+    23334.34,
+    23587.96,
+    23308.75,
+    23106.43
+   ],
+   "dates": [
+    "12.02",
+    "12.03",
+    "12.04",
+    "12.07",
+    "12.08",
+    "12.09",
+    "12.10",
+    "12.11",
+    "12.14",
+    "12.15"
+   ],
+   "ext": null
+  },
+  {
+   "name": "원/달러",
+   "value": "1,344.4",
+   "pct": 1.67,
+   "closes": [
+    1326.2,
+    1321.3,
+    1322.7,
+    1314.4,
+    1320.2,
+    1319.9,
+    1321.2,
+    1327.7,
+    1322.3,
+    1344.4
+   ],
+   "dates": [
+    "12.02",
+    "12.03",
+    "12.04",
+    "12.07",
+    "12.08",
+    "12.09",
+    "12.10",
+    "12.11",
+    "12.14",
+    "12.15"
+   ],
+   "ext": null
+  }
+ ],
+ "sectors": [
+  {
+   "id": "econ",
+   "articles": [
+    {
+     "fixed": true,
+     "tag1": "증시",
+     "tag2": "코스피",
+     "source": "서울경제",
+     "time": "12.15 16:48",
+     "title": "코스피 5000선 턱걸이 마감…삼전닉스 2~3% 뚝",
+     "url": "https://m.sedaily.com/article/20127009",
+     "summary": "코스피가 15일 2.36% 내린 5010.04에 마감해 5000선을 겨우 지켰다. 외국인이 유가증권시장에서 약 2조8000억원을 순매도하며 장중 4899선까지 밀렸다. 미국 기술주 약세와 AI 수익성에 대한 경계감이 겹쳤다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://wimg.sedaily.com/news/cms/2026/12/15/news-p.v1.20261215.89e2376565574168b5f7653f6d4f56d3_P1.jpg"
+    },
+    {
+     "fixed": true,
+     "tag1": "정책",
+     "tag2": "금융",
+     "source": "이투데이",
+     "time": "12.16 06:00",
+     "title": "저축은행 대출·투자 규제 완화…법인 대출 한도 최대 150억원",
+     "url": "https://www.etoday.co.kr/news/view/2661260",
+     "summary": "금융위원회가 16일 저축은행 대출·투자 규제를 완화하는 시행령·감독규정 개정안을 입법예고했다. 중·대형 저축은행의 법인 동일인 대출 한도를 최대 150억원으로 올리고 주식 보유 한도도 넓힌다. 개정은 내년 상반기 마무리될 예정이다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://img.etoday.co.kr/pto_db/2026/12/20261215164505_2433992_1198_336.jpg"
+    },
+    {
+     "fixed": false,
+     "tag1": "경제",
+     "tag2": "경제정책방향",
+     "source": "뉴스1",
+     "time": "12.16 05:55",
+     "title": "'모두의 성장' 경방 다음주 공개…일자리·주거·금융 '3대 민생' 전면에",
+     "url": "https://www.news1.kr/economy/trend/6387858",
+     "summary": "정부가 다음 주 '2027년 경제정책방향'을 공개한다. 내년 목표를 '모두의 성장'으로 잡고 일자리·주거·서민금융을 묶은 '3대 민생 프로젝트'를 전면에 내세울 예정이다. 성장세 속 분배 지표 악화가 과제로 꼽힌다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://i3n.news1.kr/system/photos/2026/12/1/8241664/high.jpg"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "articles": [
+    {
+     "fixed": true,
+     "tag1": "미국",
+     "tag2": "물가",
+     "source": "뉴시스",
+     "time": "12.15 23:26",
+     "title": "美 11월 생산자물가지수 전월비 0.1% ↓…에너지 가격 하락 영향",
+     "url": "https://newsis.com/view/NISX20261215_0003910439",
+     "summary": "미국 노동부 노동통계국이 15일 발표한 11월 생산자물가지수(PPI)가 전월보다 0.1% 내렸다. 전년 대비 상승률은 5.7%로 시장 예상치 6%를 밑돌았다. 에너지 가격 하락이 영향을 줬고 10월 수치도 하향 수정됐다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://img1.newsis.com/2023/08/11/NISI20230811_0000408837_web.jpg"
+    },
+    {
+     "fixed": true,
+     "tag1": "일본",
+     "tag2": "국채",
+     "source": "뉴스핌",
+     "time": "12.16 08:05",
+     "title": "美 국채에서 日 국채로 자금 이동?...외국인 10주 연속 순매수",
+     "url": "https://www.newspim.com/news/view/20261216000085",
+     "summary": "해외 투자자들이 9월 말부터 12월 첫째 주까지 10주 연속 일본 중장기 국채를 순매수했다. 15일 10년물 국채 금리는 장중 연 2.5%로 5월 이후 최저를 기록했다. 확장 재정 우려 완화와 안전자산 선호가 배경으로 꼽힌다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://img.newspim.com/news/2026/01/26/2601260436374131_191_tc.jpg"
+    },
+    {
+     "fixed": true,
+     "tag1": "우크라이나",
+     "tag2": "전쟁",
+     "source": "뉴스1",
+     "time": "12.16 06:11",
+     "title": "젤렌스키 \"러 전쟁 멈추면 대통령직 사퇴…향후 선거도 불출마\"",
+     "url": "https://news1.kr/world/europe/6388118",
+     "summary": "우크라이나 대통령이 15일(현지시간) 공개된 인터뷰에서 러시아가 전쟁을 멈추면 대통령직에서 물러나고 향후 선거에도 나서지 않겠다고 밝혔다. 러시아와의 정상회담은 중립 장소라면 응하겠지만 모스크바 방문은 배제했다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://i3n.news1.kr/system/photos/2026/12/8/8251887/high.jpg"
+    }
+   ]
+  },
+  {
+   "id": "politics",
+   "articles": [
+    {
+     "fixed": true,
+     "tag1": "국방",
+     "tag2": "북한",
+     "source": "파이낸셜뉴스",
+     "time": "12.15 18:33",
+     "title": "北 \"日홋카이도 핵 표적\"…김정은 핵무기 기지 시찰도",
+     "url": "https://www.fnnews.com/news/202612151833402526",
+     "summary": "북한 노동당 군수공업부 제1부부장이 일본의 홋카이도 장거리미사일 배치를 이유로 홋카이도를 핵 표적에 올렸다고 밝혔다. 김정은 위원장은 14일 핵무기 기지를 시찰했고, 일본 정부는 즉각 반발했다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://image.fnnews.com/resource/media/image/2023/01/03/202301030954342485_e.jpg"
+    },
+    {
+     "fixed": false,
+     "tag1": "대통령실",
+     "tag2": "외교",
+     "source": "SBS 뉴스",
+     "time": "12.16 08:05",
+     "title": "이 대통령 \"한반도정세 진전 적기\"…시진핑에 '건설적 노력' 당부",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894957",
+     "summary": "이재명 대통령이 15일(현지시간) 마이애미 G20 정상회의장에서 시진핑 주석과 약 16분간 만났다. 한반도 평화 공존을 위한 중국의 건설적 역할을 당부하고 내년 수교 35주년 교류를 제안했으며, 시 주석은 긴밀한 협력을 약속했다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://img.sbs.co.kr/newimg/news/20261216/202250563_1280.jpg"
+    },
+    {
+     "fixed": false,
+     "tag1": "특검",
+     "tag2": "수사 준비",
+     "source": "뉴스핌",
+     "time": "12.15 13:46",
+     "title": "조작기소 특검, 검찰미래위 진상조사단에 사건 기록 송부 요청",
+     "url": "https://www.newspim.com/news/view/20261215000662",
+     "summary": "윤석열 정부의 조작수사·기소 의혹을 수사하는 특검팀이 법무부 검찰미래위원회 진상조사단에 사건 기록을 보내 달라고 요청했다. 두 기관의 대상 사건이 상당 부분 겹치며, 특검은 21일 현판식 뒤 본격 수사에 들어간다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://img.newspim.com/news/2026/12/15/261215122346667_146_tc.jpg"
+    }
+   ]
+  },
+  {
+   "id": "it",
+   "articles": [
+    {
+     "fixed": true,
+     "tag1": "AI",
+     "tag2": "앤트로픽",
+     "source": "AI타임스",
+     "time": "12.15 16:57",
+     "title": "앤트로픽, 기업용 클로드에 '모델 라우터' 도입...업무별 모델 자동 선택",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218465",
+     "summary": "앤트로픽이 기업용 클로드에 '모델 라우터' 베타를 내놨다. 관리자가 켜면 첫 메시지를 분석해 하이쿠·소네트·오퍼스 중 모델과 추론 수준을 자동으로 고른다. 라우터 자체는 무료이며 비용은 기존과 대체로 비슷했다고 밝혔다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://cdn.aitimes.com/news/photo/202612/218465_223092_4332.png"
+    },
+    {
+     "fixed": true,
+     "tag1": "IT",
+     "tag2": "반도체",
+     "source": "디지털데일리",
+     "time": "12.15 15:23",
+     "title": "마이크론도 손 뗀 모바일 낸드… 삼성·SK '가격 인상 vs 中 점유율 잠식' 딜레마",
+     "url": "https://www.ddaily.co.kr/page/view/2026121515212871883",
+     "summary": "마이크론이 모바일 낸드 사업 철수를 공식화하고 생산능력을 AI 데이터센터용 SSD로 돌렸다. 삼성전자·SK하이닉스도 서버용 낸드에 투자를 몰아 모바일 낸드 공급이 빠듯해지는 가운데, 가격을 크게 올리면 중국 YMTC로 수요가 옮겨갈 수 있다는 지적이 나온다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://www.ddaily.co.kr/photos/2026/06/23/2026062308470538451_l.jpg"
+    },
+    {
+     "fixed": false,
+     "tag1": "AI",
+     "tag2": "규제",
+     "source": "디지털데일리",
+     "time": "12.16 05:14",
+     "title": "오픈AI, 'AI 전담 연방기관' 신설 제안…트럼프는 규제에 부정적",
+     "url": "https://www.ddaily.co.kr/page/view/2026121604472646693",
+     "summary": "오픈AI가 최강 AI 시스템의 안전 기준을 정하고 기준 미달 개발을 멈출 수 있는 미국 연방 AI 전담기관 신설을 제안했다. 국제 기구와의 협력 구조도 제시했으나, 트럼프 대통령은 AI를 제한하는 국제 체제에 반대 입장을 유지하고 있다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://www.ddaily.co.kr/photos/2026/09/24/2026092405473232062_l.jpg"
+    }
+   ]
+  },
+  {
+   "id": "culture",
+   "articles": [
+    {
+     "fixed": true,
+     "tag1": "애니",
+     "tag2": "방영 확정",
+     "source": "아니메!아니메!",
+     "time": "12.13 00:05",
+     "title": "「평범한 경음부」 TV 애니화 결정♪ 27년 7월 방송! 제작은 A-1 Pictures／Psyde Kick Studio 원작진도 기뻐해 \"꿈인가 의심할 정도\" \"지금부터 무척 기대돼\"",
+     "url": "https://animeanime.jp/article/2026/12/13/105579.html",
+     "summary": "소년점프+ 연재 밴드 청춘 만화 『평범한 경음부』가 TV 애니메이션으로 만들어져 2027년 7월 방송된다. 제작은 A-1 Pictures와 Psyde Kick Studio, 감독은 기쿠치 다카유키. 애니 영상이 담긴 티저 PV는 12월 19일 점프 페스타 2027 무대에서 처음 공개된다.",
+     "age": "3일 전",
+     "orig": "「ふつうの軽音部」TVアニメ化決定♪ 27年7月放送！制作はA-1 Pictures／Psyde Kick Studio 原作陣も喜び「夢かと疑うほど」「今からとても楽しみ」",
+     "deadline": null,
+     "thumb": "https://animeanime.jp/imgs/ogp_f/966872.jpg"
+    },
+    {
+     "fixed": true,
+     "tag1": "영화",
+     "tag2": "개봉 확정",
+     "source": "RNX",
+     "time": "12.14 11:42",
+     "title": "로버트 에거스 감독의 신작 '웨어울프', 2027년 1월 13일 개봉 확정! 메인 포스터 및  메인 예고편 공개",
+     "url": "https://www.rnx.kr/news/articleView.html?idxno=931614",
+     "summary": "'노스페라투'의 로버트 에거스 감독이 만든 고딕 호러 '웨어울프'가 2027년 1월 13일 국내 개봉을 확정하고 메인 포스터와 메인 예고편을 공개했다. 애런 테일러존슨, 윌렘 대포, 릴리 로즈 뎁이 출연하고 유니버설 픽쳐스가 배급한다.",
+     "age": "2일 전",
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://cdn.rnx.kr/news/thumbnail/202612/931614_969450_4124_v150.jpg"
+    },
+    {
+     "fixed": true,
+     "tag1": "드라마",
+     "tag2": "티저",
+     "source": "스포츠경향",
+     "time": "12.15 20:28",
+     "title": "‘너의 그라운’ 한효주-공명-성준-김신록, 캐릭터 포스터 4종 공개",
+     "url": "https://sports.khan.co.kr/article/202612152028003/",
+     "summary": "MBC 새 금토드라마 '너의 그라운드'가 한효주·공명·성준·김신록의 캐릭터 포스터 4종을 15일 공개했다. 좌절한 야구선수와 변호사 출신 에이전트가 다시 꿈을 향해 가는 야구장 힐링 로맨스로, 12월 25일 21:50 첫 방송된다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://images.khan.co.kr/article/2026/12/15/news-p.v1.20261215.bd2a5d6728424bdb9ebeca212c68be1d_P1.jpg"
+    }
+   ]
+  }
+ ],
+ "_meta_line": "51주차 · 75회차 브리핑"
+}
