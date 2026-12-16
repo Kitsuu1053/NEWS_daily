@@ -1,68 +1,6 @@
 {
  "retention_days": 7,
  "days": {
-  "2026-12-10": [
-   {
-    "url": "https://biz.heraldcorp.com/article/10964840",
-    "title": "금리 올린 연준에 출렁인 뉴욕증시…반도체株 반등에 낙폭 만회[투자360]"
-   },
-   {
-    "url": "https://www.etoday.co.kr/news/view/2658695",
-    "title": "중기부, 연말까지 디지털 온누리상품권 10% 할인"
-   },
-   {
-    "url": "https://www.newsis.com/view/NISX20261209_0003902646",
-    "title": "양자·우주·바이오 등 미래 먹거리 키운다…2035년 딥테크 유니콘 50개 목표"
-   },
-   {
-    "url": "https://www.news1.kr/world/usa-canada/6381847",
-    "title": "美하원, 임시예산안 통과…344대 74 초당적 가결"
-   },
-   {
-    "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01823686645677208",
-    "title": "일본, 美에 \"원전·광물 투자 요구 철회하라\"…'45일 시한' 정면 거부"
-   },
-   {
-    "url": "https://www.fnnews.com/news/202612092144141483",
-    "title": "러, 日 홋카이도 극초음속 미사일 배치에 반발…\"군국주의 부활, 상응 대응할 것\""
-   },
-   {
-    "url": "https://www.news1.kr/diplomacy/defense-diplomacy/6381651",
-    "title": "합참 \"北, 동해상으로 단거리탄도미사일 여러 발 발사\"(종합)"
-   },
-   {
-    "url": "https://www.pressian.com/pages/articles/2026120916484889283",
-    "title": "조희대 탄핵안, 발의 당일 본회의 보고…10일 표결 전망"
-   },
-   {
-    "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885524",
-    "title": "이 대통령 \"입으로 이상 말하며 사익 추구하는 사람들 가려야\""
-   },
-   {
-    "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721640",
-    "title": "AI 넘어 로봇까지…앤트로픽, 하드웨어 시장 진출 움직임 포착"
-   },
-   {
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147887",
-    "title": "SOOP, 해킹으로 개인정보 유출... SQL인젝션에 당했다"
-   },
-   {
-    "url": "https://www.newspim.com/news/view/20261209000860",
-    "title": "로봇 두뇌 된 기지국…통신 3사, 6G로 피지컬 AI 시대 연다"
-   },
-   {
-    "url": "https://gpkorea.com/news/articleView.html?idxno=149455",
-    "title": "제네시스에 포드·맥라렌까지…2027 WEC 하이퍼카 경쟁 뜨거워진다"
-   },
-   {
-    "url": "https://biz.heraldcorp.com/article/10963873",
-    "title": "현대차·기아 ‘신차’가 몰려온다"
-   },
-   {
-    "url": "https://www.sijung.co.kr/news/articleView.html?idxno=443329",
-    "title": "종로구의회, 홍보 캐릭터 공모전 개최..\"12월 29일까지..총상금 250만원\""
-   }
-  ],
   "2026-12-11": [
    {
     "url": "https://www.etoday.co.kr/news/view/2659478",
@@ -433,6 +371,68 @@
    {
     "url": "https://sports.khan.co.kr/article/202612152028003/",
     "title": "‘너의 그라운’ 한효주-공명-성준-김신록, 캐릭터 포스터 4종 공개"
+   }
+  ],
+  "2026-12-17": [
+   {
+    "url": "https://view.asiae.co.kr/article/2026121706490828212",
+    "title": "[뉴욕증시]기술주 급등에 일제히 상승 마감…나스닥 1.48% ↑"
+   },
+   {
+    "url": "https://www.hankyung.com/article/2026121645721",
+    "title": "고속도로 23개 새로 깔린다…고흥~세종엔 3개 노선 구축"
+   },
+   {
+    "url": "https://www.hankyung.com/article/2026121649167",
+    "title": "정부, 23일 제2차 공공기관 지방이전 계획 발표…국책은행 포함 주목"
+   },
+   {
+    "url": "https://www.newspim.com/news/view/20261216001235",
+    "title": "美 11월 소매판매 보합…휘발유값 급락에도 '핵심 소비 견조'"
+   },
+   {
+    "url": "https://www.newspim.com/news/view/20261216000423",
+    "title": "日, 무역적자 7개월 연속...원유 수입단가 사상 최고"
+   },
+   {
+    "url": "https://www.news1.kr/world/europe/6389477",
+    "title": "마크롱 \"내년 초 유럽산 '프레이야' 방공 체계 첫 시험\""
+   },
+   {
+    "url": "https://asiatoday.co.kr/kn/view.php?key=20261217010006991",
+    "title": "G20서 한반도 문제 논의하는 정상들…北은 미사일 쐈다"
+   },
+   {
+    "url": "https://www.fnnews.com/news/202612161143548904",
+    "title": "李대통령, 19일 트럼프와 정상회담…안보는 '핵잠', 경제는 '조선'"
+   },
+   {
+    "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896785",
+    "title": "반도체 기술 유출 알린 한국인, 중국서 징역 8년"
+   },
+   {
+    "url": "https://www.aitimes.kr/news/articleView.html?idxno=43244",
+    "title": "인공지능, 노동생산성은 높였지만 고용·임금에는 아직 뚜렷한 영향 없어…앤트로픽, AI 경제지수 보고서 공개"
+   },
+   {
+    "url": "https://www.ddaily.co.kr/page/view/2026121706243629295",
+    "title": "호주 덮친 AI 사이버 공격…일주일 만에 1400만명 정보 유출, 울워스 시총 5조원 증발"
+   },
+   {
+    "url": "https://zdnet.co.kr/view/?no=20261216094228",
+    "title": "구글, 음악 생성 AI '리리아 4' 공개…콧노래로 5분짜리 곡 만든다"
+   },
+   {
+    "url": "https://careers-americas.hyundai.com/hatci/job/El-Segundo-Genesis-Design-Center-Senior-Exterior-Designer-CA-90245/1276361400/",
+    "title": "제네시스 디자인센터 - 시니어 익스테리어 디자이너"
+   },
+   {
+    "url": "https://www.fnnews.com/news/202612160852415954",
+    "title": "전기차 충전기 15배 늘리는 현대차그룹…2035년까지 25만기 구축"
+   },
+   {
+    "url": "https://linkareer.com/activity/370704",
+    "title": "제85회 CRAMONG WINTER 디자인 공모전"
    }
   ]
  }

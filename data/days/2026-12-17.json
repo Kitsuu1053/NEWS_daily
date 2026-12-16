@@ -1,0 +1,361 @@
+{
+ "date": "2026-12-17",
+ "weather": {
+  "min": 3,
+  "max": 5,
+  "am_text": "아침까지 비",
+  "am_icon": "rain",
+  "pm_text": "흐리다 늦은 오후부터 갬",
+  "pm_icon": "cloud",
+  "humidity": null,
+  "rain": "5~20mm",
+  "pm10": null,
+  "pm25": null,
+  "ext": {
+   "pop_am": null,
+   "pop_pm": null,
+   "feels": null,
+   "wind": null,
+   "uv": null,
+   "vs_yday": null
+  }
+ },
+ "markets": [
+  {
+   "name": "코스피",
+   "value": "5,039.69",
+   "pct": 0.59,
+   "closes": [
+    5518.27,
+    5241.55,
+    5223.94,
+    5328.41,
+    5260.88,
+    5351.09,
+    5064.32,
+    5131.24,
+    5010.04,
+    5039.69
+   ],
+   "dates": [
+    "12.03",
+    "12.04",
+    "12.07",
+    "12.08",
+    "12.09",
+    "12.10",
+    "12.11",
+    "12.14",
+    "12.15",
+    "12.16"
+   ],
+   "ext": {
+    "high": "5,079.62",
+    "low": "4,862.12",
+    "flow": {
+     "외국인": -9413,
+     "기관": 2156,
+     "개인": -1980
+    }
+   }
+  },
+  {
+   "name": "나스닥",
+   "value": "23,448.50",
+   "pct": 1.48,
+   "closes": [
+    24773.02,
+    24186.78,
+    23826.04,
+    24026.11,
+    24063.38,
+    23334.34,
+    23587.96,
+    23308.75,
+    23106.43,
+    23448.5
+   ],
+   "dates": [
+    "12.03",
+    "12.04",
+    "12.07",
+    "12.08",
+    "12.09",
+    "12.10",
+    "12.11",
+    "12.14",
+    "12.15",
+    "12.16"
+   ],
+   "ext": null
+  },
+  {
+   "name": "원/달러",
+   "value": "1,350.0",
+   "pct": 0.42,
+   "closes": [
+    1321.3,
+    1322.7,
+    1314.4,
+    1320.2,
+    1319.9,
+    1321.2,
+    1327.7,
+    1322.3,
+    1344.4,
+    1350.0
+   ],
+   "dates": [
+    "12.03",
+    "12.04",
+    "12.07",
+    "12.08",
+    "12.09",
+    "12.10",
+    "12.11",
+    "12.14",
+    "12.15",
+    "12.16"
+   ],
+   "ext": null
+  }
+ ],
+ "sectors": [
+  {
+   "id": "econ",
+   "articles": [
+    {
+     "fixed": true,
+     "tag1": "증시",
+     "tag2": "나스닥",
+     "source": "아시아경제",
+     "time": "12.17 06:49",
+     "title": "[뉴욕증시]기술주 급등에 일제히 상승 마감…나스닥 1.48% ↑",
+     "url": "https://view.asiae.co.kr/article/2026121706490828212",
+     "summary": "16일(현지시간) 뉴욕증시 3대 지수가 모두 올랐다. 나스닥은 1.48% 오른 23,448.49, S&P500은 1.17%, 다우는 0.43% 상승 마감했다. 애플의 85억달러 규모 메모리 공급 계약과 미국의 대중 반도체 수출 확대 가능성이 반도체주 강세를 이끌었다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://cphoto.asiae.co.kr/listimglink/1/2026121705463149159_1797453992.jpg"
+    },
+    {
+     "fixed": true,
+     "tag1": "정책",
+     "tag2": "SOC",
+     "source": "한국경제",
+     "time": "12.16 17:46",
+     "title": "고속도로 23개 새로 깔린다…고흥~세종엔 3개 노선 구축",
+     "url": "https://www.hankyung.com/article/2026121645721",
+     "summary": "국토교통부가 16일 2026~2030년 제3차 고속도로 건설계획을 확정했다. 신설 23개·확장 12개 등 35개 사업에 5년간 69조1000억원을 투입하고 대부분을 지방권에 배정했다. 지방 주도 성장을 뒷받침하려는 취지로, 각 노선은 예비타당성조사를 통과해야 착공할 수 있다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://img.hankyung.com/photo/202612/AA.46768325.1.jpg"
+    },
+    {
+     "fixed": false,
+     "tag1": "경제",
+     "tag2": "공공기관",
+     "source": "한국경제",
+     "time": "12.16 23:27",
+     "title": "정부, 23일 제2차 공공기관 지방이전 계획 발표…국책은행 포함 주목",
+     "url": "https://www.hankyung.com/article/2026121649167",
+     "summary": "정부가 23일 제2차 공공기관 지방이전 계획을 발표한다고 총리실이 16일 밝혔다. 국무총리·지방시대위원장·국토부 장관이 이전 대상과 지역별 배치 결과를 공개한다. 산업은행·수출입은행·기업은행 등 국책은행 포함 여부가 관심이며, 정부는 내년부터 이전에 착수할 계획이다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://img.hankyung.com/photo/202612/ZA.46764625.1.jpg"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "articles": [
+    {
+     "fixed": true,
+     "tag1": "미국",
+     "tag2": "소비",
+     "source": "뉴스핌",
+     "time": "12.16 23:04",
+     "title": "美 11월 소매판매 보합…휘발유값 급락에도 '핵심 소비 견조'",
+     "url": "https://www.newspim.com/news/view/20261216001235",
+     "summary": "미국 상무부가 16일(현지시간) 발표한 11월 소매판매가 전월 대비 보합으로 시장 예상에 부합했다. 휘발유값 하락으로 주유소 매출이 줄었지만 자동차·휘발유 등을 뺀 핵심 소매판매는 0.7% 늘었다. 고물가와 증시 하락 속 연말 소비 둔화 우려도 나온다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://img.newspim.com/news/2026/12/16/2612162301246140_t1.jpg"
+    },
+    {
+     "fixed": true,
+     "tag1": "일본",
+     "tag2": "무역",
+     "source": "뉴스핌",
+     "time": "12.16 10:29",
+     "title": "日, 무역적자 7개월 연속...원유 수입단가 사상 최고",
+     "url": "https://www.newspim.com/news/view/20261216000423",
+     "summary": "일본 재무성이 16일 발표한 11월 무역통계에서 무역수지가 1조2165억엔 적자로 7개월 연속 적자를 기록했다. 수출도 늘었지만 수입 증가 폭이 더 컸다. 중동 정세 불안으로 호르무즈 해협을 피한 장거리 대체 조달이 늘면서 원유 수입단가가 엔화 기준 사상 최고치를 찍었다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://img.newspim.com/news/2026/03/11/2603111429384210_178_tc.jpg"
+    },
+    {
+     "fixed": true,
+     "tag1": "프랑스",
+     "tag2": "방공",
+     "source": "뉴스1",
+     "time": "12.16 22:27",
+     "title": "마크롱 \"내년 초 유럽산 '프레이야' 방공 체계 첫 시험\"",
+     "url": "https://www.news1.kr/world/europe/6389477",
+     "summary": "프랑스 대통령이 16일(현지시간) 파리에서 우크라이나 대통령과 회담한 자리에서 유럽산 방공 미사일 체계 '프레이야'의 첫 시험을 내년 초 실시한다고 밝혔다. 사업은 내년 중 완료될 전망이며, 요격 체계를 보유한 국가들에 우크라이나로의 장비 인도도 촉구했다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://i3n.news1.kr/system/photos/2026/12/16/8267396/high.jpg"
+    }
+   ]
+  },
+  {
+   "id": "politics",
+   "articles": [
+    {
+     "fixed": true,
+     "tag1": "국방",
+     "tag2": "북한",
+     "source": "아시아투데이",
+     "time": "12.17 00:40",
+     "title": "G20서 한반도 문제 논의하는 정상들…北은 미사일 쐈다",
+     "url": "https://asiatoday.co.kr/kn/view.php?key=20261217010006991",
+     "summary": "북한이 16일 오후 평안북도 정주 일대에서 서해상으로 근거리탄도미사일을 포함한 여러 발을 쐈다고 합참이 밝혔다. 지난 10일 이후 6일 만이자 올해 21번째 탄도미사일 발사로, G20 계기 미중 정상의 한반도 논의와 한미 정상회담 발표 직후 이뤄졌다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://img.asiatoday.co.kr/file/2026y/12m/17d/2026121701001284800069911.jpg"
+    },
+    {
+     "fixed": false,
+     "tag1": "대통령실",
+     "tag2": "한미 정상회담",
+     "source": "파이낸셜뉴스",
+     "time": "12.16 11:54",
+     "title": "李대통령, 19일 트럼프와 정상회담…안보는 '핵잠', 경제는 '조선'",
+     "url": "https://www.fnnews.com/news/202612161143548904",
+     "summary": "이재명 대통령이 18일(현지시간, 한국시간 19일) 미국 플로리다 마러라고에서 트럼프 대통령과 정상회담을 연다고 청와대 고위 관계자가 밝혔다. 안보는 핵추진잠수함 후속 협의, 경제는 조선 협력이 주요 의제로 거론되며 별도 공동문서는 계획하지 않았다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://image.fnnews.com/resource/media/image/2026/09/23/202609231204241214_e.jpg"
+    },
+    {
+     "fixed": false,
+     "tag1": "외교",
+     "tag2": "중국",
+     "source": "SBS 뉴스",
+     "time": "12.17 06:13",
+     "title": "반도체 기술 유출 알린 한국인, 중국서 징역 8년",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896785",
+     "summary": "중국 안후이성 허페이 법원이 16일 삼성전자 출신 한국인 반도체 기술자에게 간첩 혐의로 징역 8년을 선고했다. 그는 2016년 중국 창신메모리로 옮긴 뒤 2023년 12월 연행됐으며, 개정 반간첩법으로 구금된 첫 한국인이다. 가족은 항소를 검토하고 있다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://img.sbs.co.kr/newimg/news/20261217/202250901_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "it",
+   "articles": [
+    {
+     "fixed": true,
+     "tag1": "AI",
+     "tag2": "앤트로픽",
+     "source": "인공지능신문",
+     "time": "12.16 09:36",
+     "title": "인공지능, 노동생산성은 높였지만 고용·임금에는 아직 뚜렷한 영향 없어…앤트로픽, AI 경제지수 보고서 공개",
+     "url": "https://www.aitimes.kr/news/articleView.html?idxno=43244",
+     "summary": "앤트로픽이 15일(현지시간) AI 경제지수 보고서를 공개했다. AI 노출도가 높은 미국 산업에서 노동생산성 증가가 더 빨랐지만 고용과 임금에서는 아직 뚜렷한 차이가 나타나지 않았다고 분석했다. 연구진은 격차를 AI만으로 설명하긴 어렵다고 덧붙였다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://cdn.aitimes.kr/news/thumbnail/202612/43244_64918_364_v150.jpg"
+    },
+    {
+     "fixed": true,
+     "tag1": "보안",
+     "tag2": "해킹",
+     "source": "디지털데일리",
+     "time": "12.17 06:24",
+     "title": "호주 덮친 AI 사이버 공격…일주일 만에 1400만명 정보 유출, 울워스 시총 5조원 증발",
+     "url": "https://www.ddaily.co.kr/page/view/2026121706243629295",
+     "summary": "호주에서 AI를 활용한 사이버 공격이 최대 소매업체 울워스를 비롯해 보험사·전력업체·정부 부처 등으로 번졌다. 울워스는 주문·유통 시스템이 마비돼 온라인 쇼핑을 내년까지 중단했고, 대규모 개인정보 유출도 이어졌다. 공격 배후는 밝혀지지 않았다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://www.ddaily.co.kr/photos/2026/12/17/2026121706241719282_l.jpg"
+    },
+    {
+     "fixed": false,
+     "tag1": "AI",
+     "tag2": "생성형 AI",
+     "source": "지디넷코리아",
+     "time": "12.16 09:46",
+     "title": "구글, 음악 생성 AI '리리아 4' 공개…콧노래로 5분짜리 곡 만든다",
+     "url": "https://zdnet.co.kr/view/?no=20261216094228",
+     "summary": "구글이 음악 생성 AI '리리아 4'를 공개했다. 흥얼거린 멜로디나 짧은 연주 녹음으로 최대 5분 길이 곡을 만들고, 보컬을 유지한 채 반주·장르나 특정 구간만 고칠 수 있다. 플로우 뮤직과 제미나이 API, 구글 AI 스튜디오에서 제공된다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://image.zdnet.co.kr/2026/12/16/509a507e5cc547d9bcbd27f39dee8d26.jpg"
+    }
+   ]
+  },
+  {
+   "id": "culture",
+   "articles": [
+    {
+     "fixed": true,
+     "tag1": "자동차",
+     "tag2": "채용",
+     "source": "현대차 북미 채용(Genesis)",
+     "time": "12.15",
+     "title": "제네시스 디자인센터 - 시니어 익스테리어 디자이너",
+     "url": "https://careers-americas.hyundai.com/hatci/job/El-Segundo-Genesis-Design-Center-Senior-Exterior-Designer-CA-90245/1276361400/",
+     "summary": "현대차 북미 채용 사이트에 미국 캘리포니아 엘세군도 제네시스 디자인센터의 시니어 익스테리어 디자이너 공고가 12월 15일 올라왔다. 운송·제품디자인 학위, 자동차 디자인 스튜디오 경력 6년 이상, Alias·Blender 등 디지털 모델링 역량과 미국 취업 자격을 요구한다.",
+     "age": "2일 전",
+     "orig": "Genesis Design Center - Senior Exterior Designer",
+     "deadline": null,
+     "thumb": null
+    },
+    {
+     "fixed": false,
+     "tag1": "자동차",
+     "tag2": "충전 인프라",
+     "source": "파이낸셜뉴스",
+     "time": "12.16 08:54",
+     "title": "전기차 충전기 15배 늘리는 현대차그룹…2035년까지 25만기 구축",
+     "url": "https://www.fnnews.com/news/202612160852415954",
+     "summary": "현대차그룹이 국내 전기차 충전기를 약 1만6000기에서 2035년까지 25만기로 15배 이상 늘린다. 계열사 3곳의 충전사업을 현대엔지니어링으로 합쳐 브랜드를 '이피트'로 일원화했고, 내년 2월부터 PnC 인증 국산 전기차는 공공 충전기에서 카드 없이 충전할 수 있다.",
+     "age": null,
+     "orig": null,
+     "deadline": null,
+     "thumb": "https://image.fnnews.com/resource/media/image/2026/12/16/202612160852578353_e.jpg"
+    },
+    {
+     "fixed": true,
+     "tag1": "공모전",
+     "tag2": "디자인",
+     "source": "링커리어",
+     "time": "12.04",
+     "title": "제85회 CRAMONG WINTER 디자인 공모전",
+     "url": "https://linkareer.com/activity/370704",
+     "summary": "중소기업 끄라몽이 제85회 겨울 디자인 공모전을 12월 20일까지 접수한다. 학생·일반인·디자인 전공자·현직 디자이너 등 제한 없이 1인 2작품까지 낼 수 있고 분야는 일러스트·캐릭터 등이다. 1등 상금 50만원과 상패, 2·3등은 적립금 5만원과 상패를 준다.",
+     "age": null,
+     "orig": null,
+     "deadline": "12.20",
+     "thumb": "https://api.linkareer.com/attachments/1010679"
+    }
+   ]
+  }
+ ],
+ "_meta_line": "51주차 · 76회차 브리핑"
+}
